@@ -1271,7 +1271,7 @@ const STATION_DATA = [
  {
   "id": "411480",
   "siteName": "苗栗三角公園",
-  "siteNameCV": "苗栗中央L17苗栗三角公園",
+  "siteNameCV": "苗栗中央L17苗栗忠孝龍岡",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -1326,7 +1326,7 @@ const STATION_DATA = [
        "ant": "RVVPX303.6F12R2",
        "az": "90",
        "mt": "0",
-       "et": "9",
+       "et": "10",
        "lat": 24.55224,
        "lon": 120.81688
       },
@@ -1500,7 +1500,7 @@ const STATION_DATA = [
  {
   "id": "411481",
   "siteName": "造橋老庄",
-  "siteNameCV": "竹南造橋L01造橋老庄",
+  "siteNameCV": "竹南造橋L01造橋亞東外環",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -1816,7 +1816,8 @@ const STATION_DATA = [
    "竹南造橋L01造橋老庄": {
     "rmod": {
      "14": [
-      "AC Power"
+      "AC Power",
+      "SMR"
      ]
     }
    },
@@ -1840,7 +1841,7 @@ const STATION_DATA = [
  {
   "id": "411487",
   "siteName": "頭份山下",
-  "siteNameCV": "竹南頭份L02頭份山下",
+  "siteNameCV": "竹南頭份L02頭份成功大亨",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -2336,6 +2337,7 @@ const STATION_DATA = [
   "ranType": "D-RAN",
   "smod": {
    "頭份信德": [
+    "SMR",
     "Door",
     "Fire",
     "Temperature",
@@ -2857,7 +2859,7 @@ const STATION_DATA = [
  {
   "id": "411665",
   "siteName": "公館公館BBU5",
-  "siteNameCV": "公館北寮枝RH2",
+  "siteNameCV": "公館玉谷村RH4",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -3698,7 +3700,7 @@ const STATION_DATA = [
  {
   "id": "412604",
   "siteName": "竹南毅和",
-  "siteNameCV": "竹南復興L14竹南毅和",
+  "siteNameCV": "竹南復興L14竹南明勝",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -4446,7 +4448,7 @@ const STATION_DATA = [
  {
   "id": "412616",
   "siteName": "竹南自由123",
-  "siteNameCV": "竹南復興L10竹南海口保福",
+  "siteNameCV": "竹南復興L10竹南自由123",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -4554,7 +4556,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "8",
+       "et": "10",
        "lat": 24.68789,
        "lon": 120.87498
       },
@@ -4565,7 +4567,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.68789,
        "lon": 120.87498
       },
@@ -4576,7 +4578,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.68789,
        "lon": 120.87498
       },
@@ -4587,7 +4589,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.68789,
        "lon": 120.87498
       },
@@ -4598,7 +4600,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.68789,
        "lon": 120.87498
       },
@@ -4609,7 +4611,7 @@ const STATION_DATA = [
        "ant": "CV3PX308R1",
        "az": "150",
        "mt": "2",
-       "et": "8",
+       "et": "10",
        "lat": 24.68789,
        "lon": 120.87498
       }
@@ -5049,17 +5051,6 @@ const STATION_DATA = [
        "et": "0",
        "lat": 24.710001,
        "lon": 120.91645
-      },
-      {
-       "cel": "27",
-       "cov": "Indoor",
-       "rmod": "AHDB",
-       "ant": "CMAX-OMF7-43-UWI53",
-       "az": "0",
-       "mt": "0",
-       "et": "0",
-       "lat": 24.710001,
-       "lon": 120.91645
       }
      ]
     }
@@ -5408,7 +5399,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "220",
        "mt": "0",
-       "et": "2",
+       "et": "3",
        "lat": 24.70063,
        "lon": 120.89823
       },
@@ -5419,7 +5410,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "220",
        "mt": "0",
-       "et": "2",
+       "et": "3",
        "lat": 24.70063,
        "lon": 120.89823
       }
@@ -5738,7 +5729,7 @@ const STATION_DATA = [
  {
   "id": "412639",
   "siteName": "苗栗公館L16",
-  "siteNameCV": "苗栗公館L16公館苗27RH3",
+  "siteNameCV": "苗栗公館L16公館轉溝水RH4",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -6026,22 +6017,29 @@ const STATION_DATA = [
  {
   "id": "412646",
   "siteName": "後龍捲菸廠",
-  "siteNameCV": "苗栗後龍L12後龍捲煙廠",
+  "siteNameCV": "苗栗後龍L12後龍中龍",
   "town": "後龍鎮",
   "towns": [
+   "後龍鎮",
    "後龍鎮"
   ],
-  "sec": "s1/2/3",
+  "sec": "s1/2/3_s4/5/6",
   "secs": [
-   "s1/2/3"
+   "s1/2/3",
+   "s4/5/6"
   ],
   "stations": [
-   "苗栗後龍L12後龍捲煙廠"
+   "苗栗後龍L12後龍捲煙廠",
+   "苗栗後龍L12後龍中龍"
   ],
   "coords": [
    {
     "lat": 24.617131,
     "lon": 120.805739
+   },
+   {
+    "lat": 24.614126,
+    "lon": 120.78539
    }
   ],
   "cells": {
@@ -6160,6 +6158,122 @@ const STATION_DATA = [
       }
      ]
     }
+   ],
+   "苗栗後龍L12後龍中龍": [
+    {
+     "sec": 4,
+     "cells": [
+      {
+       "cel": "41",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "0",
+       "mt": "3",
+       "et": "7",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "42",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "0",
+       "mt": "3",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "43",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "0",
+       "mt": "3",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      }
+     ]
+    },
+    {
+     "sec": 5,
+     "cells": [
+      {
+       "cel": "51",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "100",
+       "mt": "4",
+       "et": "7",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "52",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "100",
+       "mt": "4",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "53",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "100",
+       "mt": "4",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      }
+     ]
+    },
+    {
+     "sec": 6,
+     "cells": [
+      {
+       "cel": "61",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "200",
+       "mt": "4",
+       "et": "7",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "62",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "200",
+       "mt": "4",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      },
+      {
+       "cel": "63",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "200",
+       "mt": "4",
+       "et": "4",
+       "lat": 24.614126,
+       "lon": 120.78539
+      }
+     ]
+    }
    ]
   },
   "nrBtsId": "4612646",
@@ -6168,6 +6282,13 @@ const STATION_DATA = [
    "苗栗後龍L12後龍捲煙廠": {
     "rmod": {
      "23": [
+      "AC Power"
+     ]
+    }
+   },
+   "苗栗後龍L12後龍中龍": {
+    "rmod": {
+     "43": [
       "AC Power"
      ]
     }
@@ -6839,7 +6960,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "90",
        "mt": "3",
-       "et": "5",
+       "et": "6",
        "lat": 24.61231,
        "lon": 120.79844
       },
@@ -6861,7 +6982,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "90",
        "mt": "3",
-       "et": "5",
+       "et": "6",
        "lat": 24.61231,
        "lon": 120.79844
       }
@@ -7039,7 +7160,7 @@ const STATION_DATA = [
   "id": "412657",
   "siteName": "大湖雪管處",
   "siteNameCV": "苗栗大湖L07大湖雪管處",
-  "town": "大湖鄉",
+  "town": "獅潭鄉",
   "towns": [
    "大湖鄉",
    "獅潭鄉",
@@ -7658,7 +7779,7 @@ const STATION_DATA = [
  {
   "id": "412761",
   "siteName": "銅科力積電CUP外",
-  "siteNameCV": "苗栗銅鑼L08銅科力積電CU外",
+  "siteNameCV": "苗栗銅鑼L07文園新",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -8399,7 +8520,7 @@ const STATION_DATA = [
  {
   "id": "412778",
   "siteName": "公館B4",
-  "siteNameCV": "公館德善堂RH3",
+  "siteNameCV": "公館五穀國小RH1",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -8492,7 +8613,7 @@ const STATION_DATA = [
  {
   "id": "412779",
   "siteName": "竹南大埔機房BBU3",
-  "siteNameCV": "竹南京鼎科技RH3",
+  "siteNameCV": "竹南微矽電子RH4",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -8726,7 +8847,7 @@ const STATION_DATA = [
  {
   "id": "412782",
   "siteName": "苗栗魚市場",
-  "siteNameCV": "苗栗中央L14苗栗民族",
+  "siteNameCV": "苗栗中央L14苗栗魚市場",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -8774,7 +8895,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "80",
        "mt": "3",
-       "et": "9",
+       "et": "12",
        "lat": 24.57229,
        "lon": 120.8086
       },
@@ -8785,7 +8906,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "80",
        "mt": "3",
-       "et": "9",
+       "et": "12",
        "lat": 24.57229,
        "lon": 120.8086
       }
@@ -8852,7 +8973,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "130",
        "mt": "2",
-       "et": "8",
+       "et": "9",
        "lat": 24.564634,
        "lon": 120.811988
       },
@@ -8863,7 +8984,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "130",
        "mt": "2",
-       "et": "8",
+       "et": "9",
        "lat": 24.564634,
        "lon": 120.811988
       }
@@ -9084,7 +9205,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "160",
        "mt": "0",
-       "et": "4",
+       "et": "6",
        "lat": 24.49609,
        "lon": 120.799335
       }
@@ -9206,7 +9327,7 @@ const STATION_DATA = [
  {
   "id": "412932",
   "siteName": "三義水美巡守",
-  "siteNameCV": "苗栗三義L12三義水美巡守",
+  "siteNameCV": "苗栗三義L12三義木雕博物館",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -9765,7 +9886,7 @@ const STATION_DATA = [
  {
   "id": "412938",
   "siteName": "竹南中美升藝達",
-  "siteNameCV": "竹南復興L18竹南新生",
+  "siteNameCV": "竹南復興L18竹南中美升藝達",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -9862,7 +9983,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "180",
        "mt": "1",
-       "et": "5",
+       "et": "6",
        "lat": 24.68284,
        "lon": 120.86314
       }
@@ -10044,7 +10165,7 @@ const STATION_DATA = [
  {
   "id": "412939",
   "siteName": "竹南聖福成功",
-  "siteNameCV": "竹南復興L19竹南龍山龍昇",
+  "siteNameCV": "竹南復興L19竹南聖福成功",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -10246,7 +10367,7 @@ const STATION_DATA = [
        "ant": "RVVPX303.6F12R2",
        "az": "70",
        "mt": "4",
-       "et": "4",
+       "et": "5",
        "lat": 24.70085,
        "lon": 120.87113
       },
@@ -10311,7 +10432,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "250",
        "mt": "0",
-       "et": "5",
+       "et": "9",
        "lat": 24.70085,
        "lon": 120.87113
       },
@@ -10322,7 +10443,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "250",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.70085,
        "lon": 120.87113
       }
@@ -10360,7 +10481,7 @@ const STATION_DATA = [
  {
   "id": "412953",
   "siteName": "通霄城北高鐵",
-  "siteNameCV": "苗栗通霄L14通霄城北高鐵",
+  "siteNameCV": "苗栗通霄L14通霄高隧二北2",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -10727,7 +10848,7 @@ const STATION_DATA = [
  {
   "id": "412954",
   "siteName": "通霄光田",
-  "siteNameCV": "苗栗通霄L18通霄電廠行政大樓",
+  "siteNameCV": "苗栗通霄L18通霄光田",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -10846,7 +10967,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "220",
        "mt": "0",
-       "et": "8",
+       "et": "6",
        "lat": 24.48903,
        "lon": 120.67854
       },
@@ -11343,8 +11464,8 @@ const STATION_DATA = [
  {
   "id": "413003",
   "siteName": "竹南佳興永貞",
-  "siteNameCV": "竹南竹南L18頭份東庄八德",
-  "town": "頭份市",
+  "siteNameCV": "竹南竹南L18竹南佳興永貞",
+  "town": "竹南鎮",
   "towns": [
    "竹南鎮",
    "頭份市"
@@ -12177,7 +12298,7 @@ const STATION_DATA = [
  {
   "id": "413009",
   "siteName": "苗栗三山社區",
-  "siteNameCV": "苗栗中央L28苗栗三山社區",
+  "siteNameCV": "苗栗中央L28苗栗大千碧英",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -13432,7 +13553,7 @@ const STATION_DATA = [
   "id": "413016",
   "siteName": "竹南京元宿舍",
   "siteNameCV": "竹南頭份L29頭份上坪",
-  "town": "竹南鎮",
+  "town": "頭份市",
   "towns": [
    "竹南鎮",
    "頭份市"
@@ -13827,8 +13948,8 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "80010761",
        "az": "270",
-       "mt": "1",
-       "et": "2",
+       "mt": "0",
+       "et": "3",
        "lat": 24.509554,
        "lon": 120.785092
       }
@@ -13962,7 +14083,7 @@ const STATION_DATA = [
  {
   "id": "413039",
   "siteName": "通霄御和園",
-  "siteNameCV": "苗栗通霄L21通霄五里",
+  "siteNameCV": "苗栗通霄L21通霄御和園",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -14099,7 +14220,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "20",
        "mt": "0",
-       "et": "2",
+       "et": "6",
        "lat": 24.466865,
        "lon": 120.680268
       },
@@ -14159,7 +14280,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "180",
        "mt": "0",
-       "et": "2",
+       "et": "6",
        "lat": 24.466865,
        "lon": 120.680268
       },
@@ -14219,7 +14340,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "300",
        "mt": "0",
-       "et": "2",
+       "et": "4",
        "lat": 24.466865,
        "lon": 120.680268
       },
@@ -15590,22 +15711,29 @@ const STATION_DATA = [
  {
   "id": "413060",
   "siteName": "竹南建國",
-  "siteNameCV": "竹南復興L21竹南建國",
+  "siteNameCV": "竹南復興L21竹南龍山二",
   "town": "竹南鎮",
   "towns": [
+   "竹南鎮",
    "竹南鎮"
   ],
-  "sec": "s1/2/3/4/5/6",
+  "sec": "s1/2/3_s4/5/6",
   "secs": [
-   "s1/2/3/4/5/6"
+   "s1/2/3",
+   "s4/5/6"
   ],
   "stations": [
-   "竹南復興L21竹南建國"
+   "竹南復興L21竹南建國",
+   "竹南復興L21竹南龍山二"
   ],
   "coords": [
    {
     "lat": 24.69064,
     "lon": 120.87286
+   },
+   {
+    "lat": 24.6839,
+    "lon": 120.86582
    }
   ],
   "cells": {
@@ -15690,45 +15818,66 @@ const STATION_DATA = [
        "lon": 120.87286
       }
      ]
-    },
+    }
+   ],
+   "竹南復興L21竹南龍山二": [
     {
      "sec": 4,
      "cells": [
       {
        "cel": "41",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "20",
+       "mt": "2",
+       "et": "10",
+       "lat": 24.6839,
+       "lon": 120.86582
+      },
+      {
+       "cel": "42",
+       "cov": "Outdoor",
+       "rmod": "FXED",
+       "ant": "RVV-65A-R3",
+       "az": "20",
+       "mt": "2",
+       "et": "8",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "43",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXED",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "20",
+       "mt": "2",
+       "et": "8",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "44",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "20",
+       "mt": "2",
+       "et": "8",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "45",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "20",
+       "mt": "2",
+       "et": "8",
+       "lat": 24.6839,
+       "lon": 120.86582
       }
      ]
     },
@@ -15737,21 +15886,36 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "51",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "160",
+       "mt": "2",
+       "et": "9",
+       "lat": 24.6839,
+       "lon": 120.86582
+      },
+      {
+       "cel": "52",
+       "cov": "Outdoor",
+       "rmod": "FXED",
+       "ant": "RVV-65A-R3",
+       "az": "160",
+       "mt": "2",
+       "et": "7",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "53",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXED",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "160",
+       "mt": "2",
+       "et": "7",
+       "lat": 24.6839,
+       "lon": 120.86582
       }
      ]
     },
@@ -15760,39 +15924,58 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "61",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "80010864",
+       "az": "250",
+       "mt": "2",
+       "et": "9",
+       "lat": 24.6839,
+       "lon": 120.86582
+      },
+      {
+       "cel": "62",
+       "cov": "Outdoor",
+       "rmod": "FXED",
+       "ant": "80010864",
+       "az": "250",
+       "mt": "2",
+       "et": "0",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "63",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FXED",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "80010864",
+       "az": "250",
+       "mt": "2",
+       "et": "0",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "64",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "80010864",
+       "az": "250",
+       "mt": "2",
+       "et": "7",
+       "lat": 24.6839,
+       "lon": 120.86582
       },
       {
        "cel": "65",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "80010864",
+       "az": "250",
+       "mt": "2",
+       "et": "7",
+       "lat": 24.6839,
+       "lon": 120.86582
       }
      ]
     }
@@ -15807,11 +15990,21 @@ const STATION_DATA = [
       "AC Power"
      ]
     }
+   },
+   "竹南復興L21竹南龍山二": {
+    "rmod": {
+     "44": [
+      "AC"
+     ]
+    }
    }
   },
   "lid": {
    "竹南復興L21竹南建國": [
     "L3060"
+   ],
+   "竹南復興L21竹南龍山二": [
+    "L3751"
    ]
   }
  },
@@ -16102,9 +16295,9 @@ const STATION_DATA = [
   "towns": [
    "公館鄉"
   ],
-  "sec": "s1/2/3",
+  "sec": "s1/2/3/4/5/6",
   "secs": [
-   "s1/2/3"
+   "s1/2/3/4/5/6"
   ],
   "stations": [
    "苗栗公館L27公館玉泉二"
@@ -16228,6 +16421,102 @@ const STATION_DATA = [
        "et": "6",
        "lat": 24.5161,
        "lon": 120.82315
+      }
+     ]
+    },
+    {
+     "sec": 4,
+     "cells": [
+      {
+       "cel": "41",
+       "cov": "",
+       "rmod": "AHDB",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "42",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "43",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      }
+     ]
+    },
+    {
+     "sec": 5,
+     "cells": [
+      {
+       "cel": "51",
+       "cov": "",
+       "rmod": "AHDB",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "52",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "53",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      }
+     ]
+    },
+    {
+     "sec": 6,
+     "cells": [
+      {
+       "cel": "61",
+       "cov": "",
+       "rmod": "AHDB",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "62",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
+      },
+      {
+       "cel": "63",
+       "cov": "",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
       }
      ]
     }
@@ -16533,22 +16822,29 @@ const STATION_DATA = [
  {
   "id": "413077",
   "siteName": "竹南聯合環球",
-  "siteNameCV": "竹南大埔L17竹南聯合環球",
+  "siteNameCV": "竹南大埔L26竹南力積電內",
   "town": "竹南鎮",
   "towns": [
+   "竹南鎮",
    "竹南鎮"
   ],
-  "sec": "s1/2/3/4/5/6",
+  "sec": "s1/2/3/4_s5/6",
   "secs": [
-   "s1/2/3/4/5/6"
+   "s1/2/3/4",
+   "s5/6"
   ],
   "stations": [
-   "竹南大埔L17竹南聯合環球"
+   "竹南大埔L17竹南聯合環球",
+   "竹南大埔L26竹南力積電內"
   ],
   "coords": [
    {
     "lat": 24.71351,
     "lon": 120.90899
+   },
+   {
+    "lat": 24.71008,
+    "lon": 120.91924
    }
   ],
   "cells": {
@@ -16715,7 +17011,9 @@ const STATION_DATA = [
        "lon": 120.90899
       }
      ]
-    },
+    }
+   ],
+   "竹南大埔L26竹南力積電內": [
     {
      "sec": 5,
      "cells": [
@@ -16723,19 +17021,23 @@ const STATION_DATA = [
        "cel": "51",
        "cov": "Indoor",
        "rmod": "FHDB",
-       "ant": "",
-       "az": "",
+       "ant": "I-ATO1-698/2700",
+       "az": "0",
        "mt": "0",
-       "et": "0"
+       "et": "0",
+       "lat": 24.71008,
+       "lon": 120.91924
       },
       {
        "cel": "53",
        "cov": "Indoor",
        "rmod": "FHEB",
-       "ant": "",
-       "az": "",
+       "ant": "I-ATO1-698/2700",
+       "az": "0",
        "mt": "0",
-       "et": "0"
+       "et": "0",
+       "lat": 24.71008,
+       "lon": 120.91924
       }
      ]
     },
@@ -16746,19 +17048,23 @@ const STATION_DATA = [
        "cel": "61",
        "cov": "Indoor",
        "rmod": "FHDB",
-       "ant": "",
-       "az": "",
+       "ant": "I-ATO1-698/2700",
+       "az": "0",
        "mt": "0",
-       "et": "0"
+       "et": "0",
+       "lat": 24.71008,
+       "lon": 120.91924
       },
       {
        "cel": "63",
        "cov": "Indoor",
        "rmod": "FHEB",
-       "ant": "",
-       "az": "",
+       "ant": "I-ATO1-698/2700",
+       "az": "0",
        "mt": "0",
-       "et": "0"
+       "et": "0",
+       "lat": 24.71008,
+       "lon": 120.91924
       }
      ]
     }
@@ -16787,19 +17093,26 @@ const STATION_DATA = [
   "siteNameCV": "苗栗中央L41苗栗文觀局",
   "town": "苗栗市",
   "towns": [
+   "苗栗市",
    "苗栗市"
   ],
-  "sec": "s1/2/3",
+  "sec": "s1/2/3_s4/5/6",
   "secs": [
-   "s1/2/3"
+   "s1/2/3",
+   "s4/5/6"
   ],
   "stations": [
-   "苗栗中央L41苗栗文觀局"
+   "苗栗中央L41苗栗文觀局",
+   "苗栗中央L41苗栗禾家"
   ],
   "coords": [
    {
     "lat": 24.56661,
     "lon": 120.82009
+   },
+   {
+    "lat": 24.560456,
+    "lon": 120.822618
    }
   ],
   "cells": {
@@ -16871,6 +17184,188 @@ const STATION_DATA = [
        "et": "12",
        "lat": 24.56661,
        "lon": 120.82009
+      }
+     ]
+    }
+   ],
+   "苗栗中央L41苗栗禾家": [
+    {
+     "sec": 4,
+     "cells": [
+      {
+       "cel": "41",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "10",
+       "mt": "4",
+       "et": "9",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "42",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "10",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "43",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "10",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "44",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "10",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "45",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "10",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      }
+     ]
+    },
+    {
+     "sec": 5,
+     "cells": [
+      {
+       "cel": "51",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "100",
+       "mt": "4",
+       "et": "9",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "52",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "100",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "53",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "100",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "54",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "100",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "55",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "100",
+       "mt": "4",
+       "et": "3",
+       "lat": 24.560456,
+       "lon": 120.822618
+      }
+     ]
+    },
+    {
+     "sec": 6,
+     "cells": [
+      {
+       "cel": "61",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "230",
+       "mt": "4",
+       "et": "9",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "62",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "230",
+       "mt": "4",
+       "et": "5",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "63",
+       "cov": "Outdoor",
+       "rmod": "AHEB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "230",
+       "mt": "4",
+       "et": "5",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "64",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "230",
+       "mt": "4",
+       "et": "5",
+       "lat": 24.560456,
+       "lon": 120.822618
+      },
+      {
+       "cel": "65",
+       "cov": "Outdoor",
+       "rmod": "AHHB",
+       "ant": "RRV4-65A-R6N43",
+       "az": "230",
+       "mt": "4",
+       "et": "5",
+       "lat": 24.560456,
+       "lon": 120.822618
       }
      ]
     }
@@ -17042,6 +17537,162 @@ const STATION_DATA = [
   },
   "nrBtsId": "",
   "ranType": "D-RAN"
+ },
+ {
+  "id": "413106",
+  "siteName": "頭份殯儀館",
+  "siteNameCV": "竹南頭份L43頭份殯儀館",
+  "town": "頭份市",
+  "towns": [
+   "頭份市"
+  ],
+  "sec": "s1/2/3",
+  "secs": [
+   "s1/2/3"
+  ],
+  "stations": [
+   "竹南頭份L43頭份殯儀館"
+  ],
+  "coords": [
+   {
+    "lat": 24.6731,
+    "lon": 120.89844
+   }
+  ],
+  "cells": {
+   "竹南頭份L43頭份殯儀館": [
+    {
+     "sec": 1,
+     "cells": [
+      {
+       "cel": "11",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "40",
+       "mt": "0",
+       "et": "7",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "12",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "40",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "13",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "40",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      }
+     ]
+    },
+    {
+     "sec": 2,
+     "cells": [
+      {
+       "cel": "21",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "130",
+       "mt": "0",
+       "et": "7",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "22",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "130",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "23",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "130",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      }
+     ]
+    },
+    {
+     "sec": 3,
+     "cells": [
+      {
+       "cel": "31",
+       "cov": "Outdoor",
+       "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "230",
+       "mt": "0",
+       "et": "7",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "32",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "230",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      },
+      {
+       "cel": "33",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "230",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.6731,
+       "lon": 120.89844
+      }
+     ]
+    }
+   ]
+  },
+  "nrBtsId": "4613106",
+  "ranType": "C-RAN",
+  "eac": {
+   "竹南頭份L43頭份殯儀館": {
+    "rmod": {
+     "13": [
+      "AC Power"
+     ]
+    }
+   }
+  },
+  "lid": {
+   "竹南頭份L43頭份殯儀館": [
+    "L3106"
+   ]
+  }
  },
  {
   "id": "413150",
@@ -17461,7 +18112,7 @@ const STATION_DATA = [
  {
   "id": "413465",
   "siteName": "後龍溪洲東",
-  "siteNameCV": "苗栗後龍L09後龍溪洲東",
+  "siteNameCV": "苗栗後龍L09後龍武德",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -18014,7 +18665,7 @@ const STATION_DATA = [
  {
   "id": "413470",
   "siteName": "苑裡營業BBU1",
-  "siteNameCV": "苑裡漁港RH3",
+  "siteNameCV": "苑裡中正RH1",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -18672,7 +19323,7 @@ const STATION_DATA = [
  {
   "id": "413481",
   "siteName": "竹南和仁新",
-  "siteNameCV": "竹南大埔L19竹南山頂RH",
+  "siteNameCV": "竹南大埔L19竹南和仁新",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -18946,7 +19597,7 @@ const STATION_DATA = [
  {
   "id": "413482",
   "siteName": "南庄南庄BBU5",
-  "siteNameCV": "南庄BBU5南庄九武RH1",
+  "siteNameCV": "南庄BBU5南庄南富口RH3",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -19108,7 +19759,7 @@ const STATION_DATA = [
  {
   "id": "413485",
   "siteName": "後龍埔頂",
-  "siteNameCV": "苗栗後龍L07後龍北龍",
+  "siteNameCV": "苗栗後龍L07後龍埔頂",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -19381,17 +20032,6 @@ const STATION_DATA = [
        "lon": 120.79205
       },
       {
-       "cel": "55",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "145",
-       "mt": "5",
-       "et": "11",
-       "lat": 24.61667,
-       "lon": 120.79205
-      },
-      {
        "cel": "57",
        "cov": "Outdoor",
        "rmod": "FHDB",
@@ -19448,17 +20088,6 @@ const STATION_DATA = [
        "az": "320",
        "mt": "4",
        "et": "10",
-       "lat": 24.61667,
-       "lon": 120.79205
-      },
-      {
-       "cel": "65",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "320",
-       "mt": "4",
-       "et": "7",
        "lat": 24.61667,
        "lon": 120.79205
       },
@@ -19986,7 +20615,7 @@ const STATION_DATA = [
  {
   "id": "413487",
   "siteName": "苗栗嘉福",
-  "siteNameCV": "苗栗嘉盛L08苗栗嘉惠新村",
+  "siteNameCV": "苗栗嘉盛L08苗栗嘉福",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -20324,7 +20953,7 @@ const STATION_DATA = [
  {
   "id": "413703",
   "siteName": "西湖五湖",
-  "siteNameCV": "西湖五湖淨雲寺",
+  "siteNameCV": "西湖五湖",
   "town": "西湖鄉",
   "towns": [
    "西湖鄉",
@@ -22091,7 +22720,8 @@ const STATION_DATA = [
     "Door",
     "Fire",
     "Temperature",
-    "ACPower"
+    "ACPower",
+    "SMR"
    ]
   }
  },
@@ -22223,7 +22853,7 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010682",
        "az": "100",
-       "mt": "0",
+       "mt": "1",
        "et": "4",
        "lat": 24.53892,
        "lon": 120.81748
@@ -22234,7 +22864,7 @@ const STATION_DATA = [
        "rmod": "AHHB",
        "ant": "80010682",
        "az": "100",
-       "mt": "0",
+       "mt": "1",
        "et": "4",
        "lat": 24.53892,
        "lon": 120.81748
@@ -22686,7 +23316,7 @@ const STATION_DATA = [
  {
   "id": "413721",
   "siteName": "公館公館",
-  "siteNameCV": "苗栗公館L01公館館南一",
+  "siteNameCV": "苗栗公館L01公館公館",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -23344,7 +23974,7 @@ const STATION_DATA = [
  {
   "id": "413725",
   "siteName": "南庄蓬萊",
-  "siteNameCV": "竹南南庄L05南庄鹿場",
+  "siteNameCV": "竹南南庄L05南庄蓬萊",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -23530,7 +24160,7 @@ const STATION_DATA = [
  {
   "id": "413726",
   "siteName": "公館石墻",
-  "siteNameCV": "苗栗公館L17公館石墻",
+  "siteNameCV": "苗栗公館L17公館福星",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -24164,7 +24794,7 @@ const STATION_DATA = [
  {
   "id": "413731",
   "siteName": "苗栗嘉盛",
-  "siteNameCV": "苗栗嘉盛L01苗栗嘉盛",
+  "siteNameCV": "苗栗嘉盛L01苗栗為公",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -24261,7 +24891,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "150",
        "mt": "5",
-       "et": "5",
+       "et": "8",
        "lat": 24.57225,
        "lon": 120.83486
       },
@@ -24272,7 +24902,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "150",
        "mt": "5",
-       "et": "5",
+       "et": "8",
        "lat": 24.57225,
        "lon": 120.83486
       },
@@ -24283,7 +24913,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "150",
        "mt": "5",
-       "et": "5",
+       "et": "8",
        "lat": 24.57225,
        "lon": 120.83486
       }
@@ -24399,7 +25029,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "6",
-       "et": "5",
+       "et": "8",
        "lat": 24.57193,
        "lon": 120.83016
       },
@@ -24410,7 +25040,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "6",
-       "et": "5",
+       "et": "8",
        "lat": 24.57193,
        "lon": 120.83016
       },
@@ -24421,7 +25051,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "6",
-       "et": "5",
+       "et": "7",
        "lat": 24.57193,
        "lon": 120.83016
       },
@@ -24432,7 +25062,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "6",
-       "et": "5",
+       "et": "8",
        "lat": 24.57193,
        "lon": 120.83016
       }
@@ -24860,7 +25490,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "330",
        "mt": "5",
-       "et": "8",
+       "et": "9",
        "lat": 24.53271,
        "lon": 120.84428
       },
@@ -24871,7 +25501,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "330",
        "mt": "5",
-       "et": "8",
+       "et": "9",
        "lat": 24.53271,
        "lon": 120.84428
       }
@@ -24899,7 +25529,7 @@ const STATION_DATA = [
  {
   "id": "413736",
   "siteName": "苗栗南苗",
-  "siteNameCV": "苗栗中央L04苗栗南苗",
+  "siteNameCV": "苗栗中央L04苗栗新東",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -24947,7 +25577,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "1",
-       "et": "12",
+       "et": "10",
        "lat": 24.55451,
        "lon": 120.81611
       },
@@ -24958,7 +25588,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "1",
-       "et": "12",
+       "et": "10",
        "lat": 24.55451,
        "lon": 120.81611
       },
@@ -24969,7 +25599,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "1",
-       "et": "12",
+       "et": "10",
        "lat": 24.55451,
        "lon": 120.81611
       },
@@ -24980,7 +25610,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "1",
-       "et": "10",
+       "et": "8",
        "lat": 24.55451,
        "lon": 120.81611
       }
@@ -25459,7 +26089,7 @@ const STATION_DATA = [
        "ant": "RVVPX305.10R3",
        "az": "90",
        "mt": "7",
-       "et": "4",
+       "et": "6",
        "lat": 24.57639,
        "lon": 120.81339
       },
@@ -25470,7 +26100,7 @@ const STATION_DATA = [
        "ant": "RVVPX305.10R3",
        "az": "90",
        "mt": "7",
-       "et": "3",
+       "et": "5",
        "lat": 24.57639,
        "lon": 120.81339
       },
@@ -25481,7 +26111,7 @@ const STATION_DATA = [
        "ant": "RVVPX305.10R3",
        "az": "90",
        "mt": "7",
-       "et": "3",
+       "et": "5",
        "lat": 24.57639,
        "lon": 120.81339
       },
@@ -25492,7 +26122,7 @@ const STATION_DATA = [
        "ant": "RVVPX305.10R3",
        "az": "90",
        "mt": "7",
-       "et": "2",
+       "et": "4",
        "lat": 24.57639,
        "lon": 120.81339
       }
@@ -25629,7 +26259,7 @@ const STATION_DATA = [
  {
   "id": "413740",
   "siteName": "後龍後龍",
-  "siteNameCV": "苗栗後龍L01後龍後龍",
+  "siteNameCV": "苗栗後龍L01後龍仁德",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -26028,7 +26658,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "5",
+       "et": "2.5",
        "lat": 24.62418,
        "lon": 120.78115
       },
@@ -26039,7 +26669,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "5",
+       "et": "2.5",
        "lat": 24.62418,
        "lon": 120.78115
       },
@@ -26104,7 +26734,7 @@ const STATION_DATA = [
  {
   "id": "413741",
   "siteName": "後龍大山",
-  "siteNameCV": "苗栗大山L01後龍大山",
+  "siteNameCV": "苗栗大山L01後龍東明",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -26574,8 +27204,8 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010864",
        "az": "140",
-       "mt": "3",
-       "et": "8",
+       "mt": "0",
+       "et": "7",
        "lat": 24.61287,
        "lon": 120.79342
       },
@@ -26585,8 +27215,8 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010864",
        "az": "140",
-       "mt": "3",
-       "et": "8",
+       "mt": "0",
+       "et": "7",
        "lat": 24.61287,
        "lon": 120.79342
       },
@@ -26597,7 +27227,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "3",
-       "et": "8",
+       "et": "7",
        "lat": 24.61287,
        "lon": 120.79342
       },
@@ -27651,7 +28281,7 @@ const STATION_DATA = [
  {
   "id": "413749",
   "siteName": "三義鯉魚",
-  "siteNameCV": "苗栗鯉魚L01三義龍騰",
+  "siteNameCV": "苗栗鯉魚L01",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -28180,8 +28810,8 @@ const STATION_DATA = [
  {
   "id": "413755",
   "siteName": "造橋大西",
-  "siteNameCV": "竹南大西L01造橋大西",
-  "town": "造橋鄉",
+  "siteNameCV": "竹南大西L01頭份崇佛寺",
+  "town": "頭份市",
   "towns": [
    "造橋鄉",
    "頭份市"
@@ -29017,7 +29647,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "220",
        "mt": "0",
-       "et": "3",
+       "et": "4",
        "lat": 24.62017,
        "lon": 120.866665
       }
@@ -29066,7 +29696,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "0",
-       "et": "4",
+       "et": "3",
        "lat": 24.62017,
        "lon": 120.866665
       }
@@ -29166,7 +29796,7 @@ const STATION_DATA = [
  {
   "id": "413761",
   "siteName": "頭份統帥",
-  "siteNameCV": "竹南頭份L20頭份立德",
+  "siteNameCV": "竹南頭份L20頭份統帥",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -29978,7 +30608,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "90",
        "mt": "0",
-       "et": "10",
+       "et": "14",
        "lat": 24.696303,
        "lon": 120.917568
       },
@@ -29989,7 +30619,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "90",
        "mt": "0",
-       "et": "8",
+       "et": "12",
        "lat": 24.696303,
        "lon": 120.917568
       },
@@ -30000,7 +30630,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "90",
        "mt": "0",
-       "et": "6",
+       "et": "10",
        "lat": 24.696303,
        "lon": 120.917568
       },
@@ -30139,7 +30769,7 @@ const STATION_DATA = [
  {
   "id": "413765",
   "siteName": "泰安虎山溫泉",
-  "siteNameCV": "苗栗泰安L03泰安虎山溫泉",
+  "siteNameCV": "苗栗泰安L03泰安武嵐",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -30466,17 +31096,6 @@ const STATION_DATA = [
        "lon": 120.78815
       },
       {
-       "cel": "25",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "190",
-       "mt": "2",
-       "et": "3",
-       "lat": 24.51953,
-       "lon": 120.78815
-      },
-      {
        "cel": "27",
        "cov": "Outdoor",
        "rmod": "FXDB",
@@ -30527,17 +31146,6 @@ const STATION_DATA = [
       },
       {
        "cel": "34",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "300",
-       "mt": "2",
-       "et": "6",
-       "lat": 24.51953,
-       "lon": 120.78815
-      },
-      {
-       "cel": "35",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -31115,7 +31723,7 @@ const STATION_DATA = [
  {
   "id": "413770",
   "siteName": "苑裡營業中心",
-  "siteNameCV": "苗栗苑裡L06苑裡神腦門市",
+  "siteNameCV": "苗栗苑裡L06苑裡營業",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -31132,8 +31740,8 @@ const STATION_DATA = [
   ],
   "coords": [
    {
-    "lat": 24.442151,
-    "lon": 120.653612
+    "lat": 24.44204,
+    "lon": 120.65362
    },
    {
     "lat": 24.44177,
@@ -31164,8 +31772,8 @@ const STATION_DATA = [
        "az": "30",
        "mt": "0",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "13",
@@ -31175,8 +31783,8 @@ const STATION_DATA = [
        "az": "30",
        "mt": "0",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "14",
@@ -31186,8 +31794,8 @@ const STATION_DATA = [
        "az": "30",
        "mt": "0",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "15",
@@ -31197,8 +31805,8 @@ const STATION_DATA = [
        "az": "30",
        "mt": "0",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "16",
@@ -31208,8 +31816,8 @@ const STATION_DATA = [
        "az": "30",
        "mt": "0",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       }
      ]
     },
@@ -31224,8 +31832,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "11",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "22",
@@ -31235,8 +31843,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "23",
@@ -31246,8 +31854,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "24",
@@ -31257,8 +31865,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "25",
@@ -31268,8 +31876,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "26",
@@ -31279,8 +31887,8 @@ const STATION_DATA = [
        "az": "135",
        "mt": "2",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       }
      ]
     },
@@ -31295,8 +31903,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "9",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "32",
@@ -31306,8 +31914,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "33",
@@ -31317,8 +31925,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "34",
@@ -31328,8 +31936,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "4",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "35",
@@ -31339,8 +31947,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "3",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       },
       {
        "cel": "36",
@@ -31350,8 +31958,8 @@ const STATION_DATA = [
        "az": "230",
        "mt": "4",
        "et": "5",
-       "lat": 24.442151,
-       "lon": 120.653612
+       "lat": 24.44204,
+       "lon": 120.65362
       }
      ]
     }
@@ -32133,7 +32741,7 @@ const STATION_DATA = [
  {
   "id": "413774",
   "siteName": "通霄城北",
-  "siteNameCV": "苗栗通霄L06城北聖吉",
+  "siteNameCV": "苗栗通霄L06通霄城北活動中心",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -32703,7 +33311,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "170",
        "mt": "3",
-       "et": "8",
+       "et": "3",
        "lat": 24.655104,
        "lon": 120.956232
       }
@@ -32752,7 +33360,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "280",
        "mt": "2",
-       "et": "3",
+       "et": "8",
        "lat": 24.655104,
        "lon": 120.956232
       }
@@ -32822,28 +33430,6 @@ const STATION_DATA = [
        "et": "4",
        "lat": 24.61821,
        "lon": 120.94903
-      },
-      {
-       "cel": "54",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010664",
-       "az": "110",
-       "mt": "2",
-       "et": "4",
-       "lat": 24.61821,
-       "lon": 120.94903
-      },
-      {
-       "cel": "55",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010664",
-       "az": "110",
-       "mt": "2",
-       "et": "3",
-       "lat": 24.61821,
-       "lon": 120.94903
       }
      ]
     },
@@ -32883,13 +33469,15 @@ const STATION_DATA = [
     "SMR",
     "Firer",
     "Temperature",
-    "AC Power"
+    "AC Power",
+    "Door"
    ],
    "竹南三灣L01三灣大河": [
     "SMR",
     "Firer",
     "Temperature",
-    "AC Power"
+    "AC Power",
+    "Door"
    ]
   },
   "eac": {
@@ -32912,7 +33500,7 @@ const STATION_DATA = [
  {
   "id": "413782",
   "siteName": "通霄通霄",
-  "siteNameCV": "苗栗通霄L05通霄通利",
+  "siteNameCV": "苗栗通霄L05通霄門市",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -33429,7 +34017,7 @@ const STATION_DATA = [
  {
   "id": "413783",
   "siteName": "通霄白沙",
-  "siteNameCV": "苗栗白沙L01通霄福泰",
+  "siteNameCV": "苗栗白沙L01通霄白沙",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -33659,7 +34247,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "20",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.56246,
        "lon": 120.71337
       }
@@ -34195,17 +34783,6 @@ const STATION_DATA = [
        "et": "2.5",
        "lat": 24.3756,
        "lon": 120.74867
-      },
-      {
-       "cel": "45",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "10",
-       "mt": "0",
-       "et": "2.5",
-       "lat": 24.3756,
-       "lon": 120.74867
       }
      ]
     },
@@ -34325,7 +34902,7 @@ const STATION_DATA = [
   },
   "lid": {
    "苗栗三義L01": [
-    "L3786"
+    "L417923L21"
    ],
    "苗栗三義L01三義伯公坑": [
     "L7629"
@@ -34407,17 +34984,6 @@ const STATION_DATA = [
       },
       {
        "cel": "14",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "50",
-       "mt": "2",
-       "et": "6",
-       "lat": 24.41386,
-       "lon": 120.77198
-      },
-      {
-       "cel": "15",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -34538,17 +35104,6 @@ const STATION_DATA = [
       },
       {
        "cel": "34",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "270",
-       "mt": "1",
-       "et": "8",
-       "lat": 24.41386,
-       "lon": 120.77198
-      },
-      {
-       "cel": "35",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -35091,7 +35646,7 @@ const STATION_DATA = [
  {
   "id": "413792",
   "siteName": "大湖大湖",
-  "siteNameCV": "苗栗大湖L01大湖分局",
+  "siteNameCV": "苗栗大湖L01大湖大湖",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -36360,7 +36915,7 @@ const STATION_DATA = [
  {
   "id": "413802",
   "siteName": "苗栗坪頂西",
-  "siteNameCV": "苗栗中央L20苗栗新勝",
+  "siteNameCV": "苗栗中央L20苗栗坪頂西",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -37029,7 +37584,7 @@ const STATION_DATA = [
  {
   "id": "413807",
   "siteName": "苑裡山腳BBU1",
-  "siteNameCV": "苑裡140線RH1",
+  "siteNameCV": "苑裡社苓RH",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -37199,7 +37754,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "2",
-       "et": "10",
+       "et": "12",
        "lat": 24.67546,
        "lon": 120.89704
       },
@@ -37254,7 +37809,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "2",
-       "et": "10",
+       "et": "12",
        "lat": 24.67546,
        "lon": 120.89704
       }
@@ -37438,7 +37993,7 @@ const STATION_DATA = [
       {
        "cel": "11",
        "cov": "Outdoor",
-       "rmod": "FHDB",
+       "rmod": "AHDB",
        "ant": "80010864",
        "az": "60",
        "mt": "0",
@@ -37493,7 +38048,7 @@ const STATION_DATA = [
       {
        "cel": "17",
        "cov": "Outdoor",
-       "rmod": "FHDB",
+       "rmod": "AHDB",
        "ant": "80010864",
        "az": "60",
        "mt": "0",
@@ -37509,7 +38064,7 @@ const STATION_DATA = [
       {
        "cel": "21",
        "cov": "Outdoor",
-       "rmod": "FHDB",
+       "rmod": "AHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "150",
        "mt": "0",
@@ -37531,7 +38086,7 @@ const STATION_DATA = [
       {
        "cel": "27",
        "cov": "Outdoor",
-       "rmod": "FHDB",
+       "rmod": "AHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "150",
        "mt": "0",
@@ -37575,7 +38130,7 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "41",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "AHDB",
        "ant": "SLI2-06360",
        "az": "0",
@@ -37586,7 +38141,7 @@ const STATION_DATA = [
       },
       {
        "cel": "42",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "SLI2-06360",
        "az": "0",
@@ -37597,7 +38152,7 @@ const STATION_DATA = [
       },
       {
        "cel": "43",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "SLI2-06360",
        "az": "0",
@@ -37608,7 +38163,7 @@ const STATION_DATA = [
       },
       {
        "cel": "44",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "AHHB",
        "ant": "SLI2-06360",
        "az": "0",
@@ -37675,7 +38230,7 @@ const STATION_DATA = [
   "eac": {
    "苗栗西湖L05四湖糠榔": {
     "rmod": {
-     "11": [
+     "14": [
       "AC Power"
      ]
     }
@@ -38009,7 +38564,7 @@ const STATION_DATA = [
  {
   "id": "413818",
   "siteName": "後龍公司寮",
-  "siteNameCV": "後龍海巡署RH2",
+  "siteNameCV": "後龍公司寮",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -38370,7 +38925,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "140",
        "mt": "0",
-       "et": "5",
+       "et": "7",
        "lat": 24.54652,
        "lon": 120.793134
       },
@@ -38381,7 +38936,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "140",
        "mt": "0",
-       "et": "5",
+       "et": "7",
        "lat": 24.54652,
        "lon": 120.793134
       },
@@ -38430,7 +38985,7 @@ const STATION_DATA = [
  {
   "id": "413821",
   "siteName": "苗栗新東橋",
-  "siteNameCV": "苗栗中央L05苗栗金華",
+  "siteNameCV": "苗栗中央L05苗栗新東橋",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -38478,7 +39033,7 @@ const STATION_DATA = [
        "ant": "742237",
        "az": "10",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.546745,
        "lon": 120.827233
       },
@@ -38489,7 +39044,7 @@ const STATION_DATA = [
        "ant": "742237",
        "az": "10",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.546745,
        "lon": 120.827233
       }
@@ -38516,7 +39071,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.546745,
        "lon": 120.827233
       },
@@ -38527,7 +39082,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.546745,
        "lon": 120.827233
       },
@@ -38538,7 +39093,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.546745,
        "lon": 120.827233
       },
@@ -38676,7 +39231,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "8",
+       "et": "6",
        "lat": 24.54227,
        "lon": 120.82261
       },
@@ -38687,7 +39242,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "8",
+       "et": "6",
        "lat": 24.54227,
        "lon": 120.82261
       }
@@ -38838,7 +39393,7 @@ const STATION_DATA = [
  {
   "id": "413827",
   "siteName": "後龍恩德",
-  "siteNameCV": "苗栗後龍L06後龍恩德",
+  "siteNameCV": "苗栗後龍L06後龍新港一路",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -39106,7 +39661,7 @@ const STATION_DATA = [
     "rmod": {
      "63": [
       "AC Power",
-      "Door",
+      "SMR",
       "Fire",
       "Temperature"
      ]
@@ -39125,8 +39680,8 @@ const STATION_DATA = [
  {
   "id": "413831",
   "siteName": "銅鑼銅鑼BBU1",
-  "siteNameCV": "苗栗銅鑼L05銅鑼九湖",
-  "town": "西湖鄉",
+  "siteNameCV": "苗栗銅鑼L05後龍溪RH1",
+  "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
    "銅鑼鄉",
@@ -39491,7 +40046,7 @@ const STATION_DATA = [
  {
   "id": "413832",
   "siteName": "西湖B1鄉公所RH1",
-  "siteNameCV": "苗栗西湖L07西湖楓櫥溪RH",
+  "siteNameCV": "苗栗西湖L07鄉公所RH1",
   "town": "西湖鄉",
   "towns": [
    "西湖鄉",
@@ -39613,7 +40168,7 @@ const STATION_DATA = [
        "rmod": "AHDB",
        "ant": "742215",
        "az": "190",
-       "mt": "0",
+       "mt": "2",
        "et": "0",
        "lat": 24.53863,
        "lon": 120.75064
@@ -39624,7 +40179,7 @@ const STATION_DATA = [
        "rmod": "AHEB",
        "ant": "742215",
        "az": "190",
-       "mt": "2",
+       "mt": "0",
        "et": "0",
        "lat": 24.53863,
        "lon": 120.75064
@@ -39635,7 +40190,7 @@ const STATION_DATA = [
        "rmod": "AHEB",
        "ant": "742215",
        "az": "190",
-       "mt": "0",
+       "mt": "2",
        "et": "0",
        "lat": 24.53863,
        "lon": 120.75064
@@ -40087,7 +40642,7 @@ const STATION_DATA = [
  {
   "id": "413840",
   "siteName": "苗栗嘉新福樂",
-  "siteNameCV": "苗栗嘉盛L06經國河濱",
+  "siteNameCV": "苗栗嘉盛L06苗栗嘉新福樂",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -40413,7 +40968,7 @@ const STATION_DATA = [
  {
   "id": "413847",
   "siteName": "苑裡營業BBU5",
-  "siteNameCV": "苑裡海岸RH1",
+  "siteNameCV": "苑裡南房幼獅RH3",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -40446,24 +41001,7 @@ const STATION_DATA = [
    }
   ],
   "cells": {
-   "苑裡海岸RH1": [
-    {
-     "sec": 1,
-     "cells": [
-      {
-       "cel": "13",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "80010247",
-       "az": "110",
-       "mt": "0",
-       "et": "3",
-       "lat": 24.444632,
-       "lon": 120.642881
-      }
-     ]
-    }
-   ],
+   "苑裡海岸RH1": [],
    "苑裡北房RH2": [
     {
      "sec": 2,
@@ -40482,26 +41020,9 @@ const STATION_DATA = [
      ]
     }
    ],
-   "苑裡南房幼獅RH3": [
-    {
-     "sec": 3,
-     "cells": [
-      {
-       "cel": "33",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "80010247",
-       "az": "0",
-       "mt": "0",
-       "et": "8",
-       "lat": 24.4314,
-       "lon": 120.6354
-      }
-     ]
-    }
-   ]
+   "苑裡南房幼獅RH3": []
   },
-  "nrBtsId": "",
+  "nrBtsId": "4623819",
   "ranType": "D-RAN",
   "smod": {
    "苑裡海岸RH1": [
@@ -40617,17 +41138,6 @@ const STATION_DATA = [
        "lon": 120.84028
       },
       {
-       "cel": "15",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "30",
-       "mt": "1",
-       "et": "7",
-       "lat": 24.61431,
-       "lon": 120.84028
-      },
-      {
        "cel": "17",
        "cov": "Outdoor",
        "rmod": "FXDB",
@@ -40660,8 +41170,8 @@ const STATION_DATA = [
        "rmod": "FXEB",
        "ant": "80010864",
        "az": "130",
-       "mt": "1",
-       "et": "4",
+       "mt": "0",
+       "et": "5",
        "lat": 24.61431,
        "lon": 120.84028
       },
@@ -40671,8 +41181,8 @@ const STATION_DATA = [
        "rmod": "FXEB",
        "ant": "80010864",
        "az": "130",
-       "mt": "0",
-       "et": "4",
+       "mt": "1",
+       "et": "5",
        "lat": 24.61431,
        "lon": 120.84028
       },
@@ -40682,7 +41192,7 @@ const STATION_DATA = [
        "rmod": "FRHG",
        "ant": "80010864",
        "az": "130",
-       "mt": "1",
+       "mt": "0",
        "et": "4",
        "lat": 24.61431,
        "lon": 120.84028
@@ -40693,7 +41203,7 @@ const STATION_DATA = [
        "rmod": "FRHG",
        "ant": "80010864",
        "az": "130",
-       "mt": "0",
+       "mt": "1",
        "et": "2.5",
        "lat": 24.61431,
        "lon": 120.84028
@@ -40749,17 +41259,6 @@ const STATION_DATA = [
       },
       {
        "cel": "34",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "240",
-       "mt": "2",
-       "et": "3",
-       "lat": 24.61431,
-       "lon": 120.84028
-      },
-      {
-       "cel": "35",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -40903,7 +41402,7 @@ const STATION_DATA = [
        "ant": "80010290V02",
        "az": "90",
        "mt": "0",
-       "et": "9",
+       "et": "10",
        "lat": 24.692501,
        "lon": 120.87707
       }
@@ -41346,7 +41845,7 @@ const STATION_DATA = [
  {
   "id": "413957",
   "siteName": "泰安大興BBU1",
-  "siteNameCV": "苗栗泰安L05泰安鄉公所RH",
+  "siteNameCV": "苗栗泰安L05泰安圓墩RH",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -41800,7 +42299,7 @@ const STATION_DATA = [
  {
   "id": "413966",
   "siteName": "苑裡營業BBU3",
-  "siteNameCV": "苑裡新復RH3",
+  "siteNameCV": "苑裡新復RH2",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -42167,7 +42666,7 @@ const STATION_DATA = [
  {
   "id": "413969",
   "siteName": "頭份山下中華",
-  "siteNameCV": "竹南頭份L21頭份山下中華",
+  "siteNameCV": "竹南頭份L21頭份福金新村",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -42204,7 +42703,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "90",
        "mt": "0",
-       "et": "7",
+       "et": "8",
        "lat": 24.70059,
        "lon": 120.92033
       },
@@ -42509,7 +43008,7 @@ const STATION_DATA = [
  {
   "id": "413970",
   "siteName": "苗栗社寮",
-  "siteNameCV": "苗栗嘉盛L05苗栗中華",
+  "siteNameCV": "苗栗嘉盛L05苗栗社寮",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -42556,7 +43055,7 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "80010864",
        "az": "100",
-       "mt": "0",
+       "mt": "2",
        "et": "2.5",
        "lat": 24.569925,
        "lon": 120.825059
@@ -42711,7 +43210,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "360",
        "mt": "3",
-       "et": "3",
+       "et": "5",
        "lat": 24.57951,
        "lon": 120.82454
       },
@@ -42722,7 +43221,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "360",
        "mt": "3",
-       "et": "3",
+       "et": "5",
        "lat": 24.57951,
        "lon": 120.82454
       },
@@ -42733,7 +43232,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "360",
        "mt": "3",
-       "et": "3",
+       "et": "5",
        "lat": 24.57951,
        "lon": 120.82454
       },
@@ -42744,7 +43243,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "360",
        "mt": "3",
-       "et": "3",
+       "et": "5",
        "lat": 24.57951,
        "lon": 120.82454
       }
@@ -43335,7 +43834,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "8",
+       "et": "13",
        "lat": 24.68343,
        "lon": 120.87282
       },
@@ -43346,7 +43845,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "6",
+       "et": "9",
        "lat": 24.68343,
        "lon": 120.87282
       },
@@ -43368,7 +43867,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "8",
+       "et": "13",
        "lat": 24.68343,
        "lon": 120.87282
       }
@@ -43519,7 +44018,7 @@ const STATION_DATA = [
  {
   "id": "413984",
   "siteName": "通霄飛牛原墅",
-  "siteNameCV": "通霄飛牛原墅RH1",
+  "siteNameCV": "通霄飛牛原墅RH2",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -43950,7 +44449,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "20",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.43409,
        "lon": 120.64463
       },
@@ -43961,7 +44460,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "20",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.43409,
        "lon": 120.64463
       },
@@ -43972,7 +44471,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "20",
        "mt": "0",
-       "et": "6",
+       "et": "7",
        "lat": 24.43409,
        "lon": 120.64463
       },
@@ -44133,7 +44632,7 @@ const STATION_DATA = [
  {
   "id": "413992",
   "siteName": "三義鍋爐",
-  "siteNameCV": "苗栗三義L18三義藝術村",
+  "siteNameCV": "苗栗三義L18三義鍋爐",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -44727,7 +45226,7 @@ const STATION_DATA = [
  {
   "id": "413996",
   "siteName": "後龍灣寶庄",
-  "siteNameCV": "苗栗大山L06後龍灣寶庄",
+  "siteNameCV": "苗栗大山L06後龍百變影城",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -44908,7 +45407,7 @@ const STATION_DATA = [
  {
   "id": "414003",
   "siteName": "大湖南湖",
-  "siteNameCV": "苗栗大湖L05大湖竹高屋",
+  "siteNameCV": "苗栗大湖L05大湖南湖",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -45306,7 +45805,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "10",
        "mt": "2",
-       "et": "5",
+       "et": "6",
        "lat": 24.54585,
        "lon": 120.80928
       },
@@ -45317,7 +45816,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "10",
        "mt": "2",
-       "et": "5",
+       "et": "6",
        "lat": 24.54585,
        "lon": 120.80928
       },
@@ -45328,7 +45827,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "10",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.54585,
        "lon": 120.80928
       },
@@ -45339,7 +45838,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "10",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.54585,
        "lon": 120.80928
       }
@@ -45419,7 +45918,7 @@ const STATION_DATA = [
  {
   "id": "414008",
   "siteName": "西湖三湖",
-  "siteNameCV": "苗栗西湖L03西湖中央",
+  "siteNameCV": "苗栗西湖L03西湖三湖",
   "town": "西湖鄉",
   "towns": [
    "西湖鄉",
@@ -45651,18 +46150,28 @@ const STATION_DATA = [
       "AC Power"
      ]
     }
+   },
+   "苗栗西湖L03西湖中央": {
+    "rmod": {
+     "53": [
+      "AC"
+     ]
+    }
    }
   },
   "lid": {
    "苗栗西湖L03西湖三湖": [
     "L4008"
+   ],
+   "苗栗西湖L03西湖中央": [
+    "L4056"
    ]
   }
  },
  {
   "id": "414009",
   "siteName": "後龍海寶",
-  "siteNameCV": "苗栗大山L02後龍海寶",
+  "siteNameCV": "苗栗大山L02後龍大山火車站",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -46417,7 +46926,7 @@ const STATION_DATA = [
  {
   "id": "414017",
   "siteName": "苑裡西平",
-  "siteNameCV": "苗栗苑裡L03通霄月稱光明寺",
+  "siteNameCV": "苗栗苑裡L03苑裡西平",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -47186,7 +47695,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "300",
        "mt": "0",
-       "et": "3",
+       "et": "4",
        "lat": 24.57942,
        "lon": 120.87688
       },
@@ -47197,7 +47706,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "300",
        "mt": "0",
-       "et": "3",
+       "et": "4",
        "lat": 24.57942,
        "lon": 120.87688
       },
@@ -47341,10 +47850,10 @@ const STATION_DATA = [
    "西湖鄉",
    "西湖鄉"
   ],
-  "sec": "s1/2/3_s4",
+  "sec": "s1/2/3_s4/7/8/9",
   "secs": [
    "s1/2/3",
-   "s4"
+   "s4/7/8/9"
   ],
   "stations": [
    "苗栗銅鑼L23西湖高埔",
@@ -47460,6 +47969,84 @@ const STATION_DATA = [
        "lon": 120.76161
       }
      ]
+    },
+    {
+     "sec": 7,
+     "cells": [
+      {
+       "cel": "71",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "7"
+      },
+      {
+       "cel": "73",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "4"
+      }
+     ]
+    },
+    {
+     "sec": 8,
+     "cells": [
+      {
+       "cel": "81",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "7"
+      },
+      {
+       "cel": "83",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "4"
+      }
+     ]
+    },
+    {
+     "sec": 9,
+     "cells": [
+      {
+       "cel": "91",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "7"
+      },
+      {
+       "cel": "92",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "4"
+      },
+      {
+       "cel": "93",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "4"
+      }
+     ]
     }
    ]
   },
@@ -47486,7 +48073,7 @@ const STATION_DATA = [
  {
   "id": "414026",
   "siteName": "三義八股",
-  "siteNameCV": "苗栗三義L09銅鑼新隆國小",
+  "siteNameCV": "苗栗三義L09三義八股",
   "town": "銅鑼鄉",
   "towns": [
    "三義鄉",
@@ -48150,7 +48737,7 @@ const STATION_DATA = [
  {
   "id": "414038",
   "siteName": "公館館東",
-  "siteNameCV": "苗栗公館L05公館五谷",
+  "siteNameCV": "苗栗公館L05公館館東",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -48550,7 +49137,7 @@ const STATION_DATA = [
  {
   "id": "414040",
   "siteName": "三義山線鐵路",
-  "siteNameCV": "苗栗三義L08三義山線鐵路",
+  "siteNameCV": "苗栗三義L08八櫃枝",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -48863,7 +49450,7 @@ const STATION_DATA = [
  {
   "id": "414048",
   "siteName": "竹南友旺",
-  "siteNameCV": "竹南大埔L08竹南友旺",
+  "siteNameCV": "竹南大埔L08竹南公義公館",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -49134,7 +49721,7 @@ const STATION_DATA = [
  {
   "id": "414049",
   "siteName": "三義火車站",
-  "siteNameCV": "苗栗三義L04三義大坑",
+  "siteNameCV": "苗栗三義L04三義火車站",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -49412,7 +49999,7 @@ const STATION_DATA = [
  {
   "id": "414050",
   "siteName": "竹南崎頂南",
-  "siteNameCV": "竹南復興L09竹南綠屯新",
+  "siteNameCV": "竹南復興L09竹南崎頂南",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -49898,7 +50485,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.712,
        "lon": 120.88153
       },
@@ -49909,7 +50496,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.712,
        "lon": 120.88153
       },
@@ -49920,7 +50507,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "2",
-       "et": "6",
+       "et": "8",
        "lat": 24.712,
        "lon": 120.88153
       }
@@ -50019,28 +50606,6 @@ const STATION_DATA = [
        "et": "5",
        "lat": 24.69156,
        "lon": 120.86591
-      },
-      {
-       "cel": "14",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "C2D0510X6",
-       "az": "10",
-       "mt": "2",
-       "et": "5",
-       "lat": 24.69156,
-       "lon": 120.86591
-      },
-      {
-       "cel": "15",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "C2D0510X6",
-       "az": "10",
-       "mt": "2",
-       "et": "5",
-       "lat": 24.69156,
-       "lon": 120.86591
       }
      ]
     },
@@ -50063,17 +50628,6 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "FHEB",
        "ant": "742271",
-       "az": "120",
-       "mt": "2",
-       "et": "6",
-       "lat": 24.69156,
-       "lon": 120.86591
-      },
-      {
-       "cel": "24",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010681",
        "az": "120",
        "mt": "2",
        "et": "6",
@@ -50106,23 +50660,12 @@ const STATION_DATA = [
        "et": "2",
        "lat": 24.69156,
        "lon": 120.86591
-      },
-      {
-       "cel": "34",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010681",
-       "az": "250",
-       "mt": "2",
-       "et": "2",
-       "lat": 24.69156,
-       "lon": 120.86591
       }
      ]
     }
    ]
   },
-  "nrBtsId": "4614052",
+  "nrBtsId": "",
   "ranType": "D-RAN",
   "smod": {
    "竹南龍鳳": [
@@ -50263,8 +50806,8 @@ const STATION_DATA = [
  {
   "id": "414055",
   "siteName": "西湖南勢山",
-  "siteNameCV": "苗栗西湖L06西湖南勢山",
-  "town": "後龍鎮",
+  "siteNameCV": "苗栗西湖L06西湖優泥",
+  "town": "西湖鄉",
   "towns": [
    "後龍鎮",
    "西湖鄉"
@@ -50423,7 +50966,7 @@ const STATION_DATA = [
       {
        "cel": "42",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "40",
        "mt": "0",
@@ -50434,7 +50977,7 @@ const STATION_DATA = [
       {
        "cel": "43",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "40",
        "mt": "0",
@@ -50461,7 +51004,7 @@ const STATION_DATA = [
       {
        "cel": "52",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "210",
        "mt": "0",
@@ -50472,7 +51015,7 @@ const STATION_DATA = [
       {
        "cel": "53",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "210",
        "mt": "0",
@@ -50499,7 +51042,7 @@ const STATION_DATA = [
       {
        "cel": "62",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "330",
        "mt": "0",
@@ -50510,7 +51053,7 @@ const STATION_DATA = [
       {
        "cel": "63",
        "cov": "Outdoor",
-       "rmod": "AHEB",
+       "rmod": "AHEGG",
        "ant": "80010864",
        "az": "330",
        "mt": "0",
@@ -51149,10 +51692,10 @@ const STATION_DATA = [
    "苑裡鎮",
    "苑裡鎮"
   ],
-  "sec": "s1/2/3_s4",
+  "sec": "s1/2/3_s4/5/6",
   "secs": [
    "s1/2/3",
-   "s4"
+   "s4/5/6"
   ],
   "stations": [
    "苗栗苑裡L08苑裡海岸",
@@ -51310,6 +51853,34 @@ const STATION_DATA = [
        "et": "0",
        "lat": 24.440002,
        "lon": 120.629296
+      }
+     ]
+    },
+    {
+     "sec": 5,
+     "cells": [
+      {
+       "cel": "53",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "0"
+      }
+     ]
+    },
+    {
+     "sec": 6,
+     "cells": [
+      {
+       "cel": "63",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "3",
+       "et": "2"
       }
      ]
     }
@@ -51530,8 +52101,8 @@ const STATION_DATA = [
  {
   "id": "414067",
   "siteName": "泰安中興",
-  "siteNameCV": "苗栗大湖L06大湖小邦尾RH",
-  "town": "大湖鄉",
+  "siteNameCV": "苗栗大湖L06泰安中興",
+  "town": "泰安鄉",
   "towns": [
    "泰安鄉",
    "大湖鄉",
@@ -51671,6 +52242,15 @@ const STATION_DATA = [
        "et": "4",
        "lat": 24.42938,
        "lon": 120.88676
+      },
+      {
+       "cel": "41",
+       "cov": "",
+       "rmod": "FHDB",
+       "ant": "",
+       "az": "",
+       "mt": "",
+       "et": ""
       }
      ]
     }
@@ -52252,7 +52832,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "11",
+       "et": "2",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52263,7 +52843,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52274,7 +52854,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52285,7 +52865,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "30",
        "mt": "2",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52361,7 +52941,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "4",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52372,7 +52952,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "4",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52383,7 +52963,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "4",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.47841,
        "lon": 120.69479
       },
@@ -52672,7 +53252,7 @@ const STATION_DATA = [
  {
   "id": "414076",
   "siteName": "造橋育達學院",
-  "siteNameCV": "竹南豐湖L02造橋育達學院",
+  "siteNameCV": "竹南豐湖L02造橋流星花園",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -53840,7 +54420,8 @@ const STATION_DATA = [
     "Door",
     "Fire",
     "Temperature",
-    "AC Power"
+    "AC Power",
+    "SMR"
    ]
   }
  },
@@ -53915,7 +54496,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "260",
        "mt": "1",
-       "et": "6",
+       "et": "8",
        "lat": 24.69131,
        "lon": 120.94397
       }
@@ -54052,7 +54633,7 @@ const STATION_DATA = [
  {
   "id": "414093",
   "siteName": "大湖武榮",
-  "siteNameCV": "苗栗大湖L03大湖武榮",
+  "siteNameCV": "苗栗大湖L03大湖義和",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -54821,8 +55402,8 @@ const STATION_DATA = [
  {
   "id": "414097",
   "siteName": "後龍國寶",
-  "siteNameCV": "苗栗後龍L04造橋大潭",
-  "town": "造橋鄉",
+  "siteNameCV": "苗栗後龍L04後龍國寶",
+  "town": "後龍鎮",
   "towns": [
    "後龍鎮",
    "造橋鄉"
@@ -54869,7 +55450,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "1",
-       "et": "7",
+       "et": "8",
        "lat": 24.62128,
        "lon": 120.810618
       },
@@ -54880,7 +55461,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "1",
-       "et": "7",
+       "et": "8",
        "lat": 24.62128,
        "lon": 120.810618
       },
@@ -54891,7 +55472,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "1",
-       "et": "7",
+       "et": "8",
        "lat": 24.62128,
        "lon": 120.810618
       },
@@ -55105,7 +55686,7 @@ const STATION_DATA = [
  {
   "id": "414098",
   "siteName": "南庄七星宮",
-  "siteNameCV": "竹南南庄L01南庄七星宮",
+  "siteNameCV": "南庄南山傳奇RH4",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -55624,7 +56205,7 @@ const STATION_DATA = [
  {
   "id": "414600",
   "siteName": "卓蘭內灣二",
-  "siteNameCV": "東勢卓蘭L01卓蘭內灣二",
+  "siteNameCV": "東勢卓蘭L01卓蘭內灣金櫃",
   "town": "卓蘭鎮",
   "towns": [
    "卓蘭鎮",
@@ -55897,8 +56478,8 @@ const STATION_DATA = [
  {
   "id": "415362",
   "siteName": "竹南大西L04",
-  "siteNameCV": "竹南大西L04造橋平興鶴巢RH",
-  "town": "頭份市",
+  "siteNameCV": "竹南大西L04頭份福樂新村RH",
+  "town": "造橋鄉",
   "towns": [
    "造橋鄉",
    "造橋鄉",
@@ -56096,7 +56677,7 @@ const STATION_DATA = [
  {
   "id": "415368",
   "siteName": "頭份頭份BBU3",
-  "siteNameCV": "頭份斗煥RH1",
+  "siteNameCV": "頭份民族RH4",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -56176,7 +56757,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "0",
        "mt": "0",
-       "et": "9",
+       "et": "10",
        "lat": 24.6636,
        "lon": 120.92177
       },
@@ -56187,7 +56768,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "0",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.6636,
        "lon": 120.92177
       }
@@ -56291,7 +56872,7 @@ const STATION_DATA = [
  {
   "id": "415369",
   "siteName": "造橋冠軍",
-  "siteNameCV": "竹南造橋L05造橋台隧豐富",
+  "siteNameCV": "竹南造橋L05造橋冠軍",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -56379,33 +56960,33 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "41",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "FHDB",
        "ant": "內建天線",
        "az": "0",
-       "mt": "",
+       "mt": "0",
        "et": "4",
        "lat": 24.62416,
        "lon": 120.84822
       },
       {
        "cel": "42",
-       "cov": "Outdoor",
+       "cov": "Indoor",
        "rmod": "AHEGG",
        "ant": "內建天線",
        "az": "0",
-       "mt": "0",
+       "mt": "",
        "et": "2",
        "lat": 24.62416,
        "lon": 120.8482
       },
       {
        "cel": "43",
-       "cov": "Outdoor",
+       "cov": "Indoor",
        "rmod": "AHEGG",
        "ant": "內建天線",
        "az": "0",
-       "mt": "0",
+       "mt": "",
        "et": "2",
        "lat": 24.62416,
        "lon": 120.8482
@@ -56485,7 +57066,7 @@ const STATION_DATA = [
  {
   "id": "415378",
   "siteName": "通霄通霄BBU3",
-  "siteNameCV": "通霄交流道-RRH3",
+  "siteNameCV": "通霄北勢窩RRH1",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -56539,7 +57120,7 @@ const STATION_DATA = [
        "rmod": "FRHG",
        "ant": "80010761",
        "az": "30",
-       "mt": "-3",
+       "mt": "0",
        "et": "3",
        "lat": 24.504,
        "lon": 120.69958
@@ -56746,7 +57327,7 @@ const STATION_DATA = [
  {
   "id": "415387",
   "siteName": "三義三義BBU5",
-  "siteNameCV": "三義大坑RH1",
+  "siteNameCV": "三義大坑民宿RH2",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -56850,7 +57431,7 @@ const STATION_DATA = [
  {
   "id": "415388",
   "siteName": "西湖西湖BBU3",
-  "siteNameCV": "福龍RH1",
+  "siteNameCV": "西湖船底窩RH",
   "town": "通霄鎮",
   "towns": [
    "後龍鎮",
@@ -56996,8 +57577,8 @@ const STATION_DATA = [
   ],
   "coords": [
    {
-    "lat": 24.433794,
-    "lon": 120.691946
+    "lat": 24.431532,
+    "lon": 120.693672
    },
    {
     "lat": 24.43171,
@@ -57028,8 +57609,8 @@ const STATION_DATA = [
        "az": "0",
        "mt": "0",
        "et": "4",
-       "lat": 24.433794,
-       "lon": 120.691946
+       "lat": 24.431532,
+       "lon": 120.693672
       }
      ]
     }
@@ -57616,7 +58197,7 @@ const STATION_DATA = [
  {
   "id": "415408",
   "siteName": "頭屋機房",
-  "siteNameCV": "苗栗頭屋L02頭屋象山",
+  "siteNameCV": "苗栗頭屋L02頭屋機房",
   "town": "頭屋鄉",
   "towns": [
    "頭屋鄉",
@@ -57740,7 +58321,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "300",
        "mt": "2",
-       "et": "7",
+       "et": "4",
        "lat": 24.573464,
        "lon": 120.850229
       },
@@ -57751,7 +58332,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "300",
        "mt": "2",
-       "et": "7",
+       "et": "4",
        "lat": 24.573464,
        "lon": 120.850229
       }
@@ -57845,7 +58426,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "300",
        "mt": "1",
-       "et": "10",
+       "et": "11",
        "lat": 24.578724,
        "lon": 120.857969
       },
@@ -57987,17 +58568,6 @@ const STATION_DATA = [
        "et": "3",
        "lat": 24.602824,
        "lon": 120.865592
-      },
-      {
-       "cel": "15",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "30",
-       "mt": "2",
-       "et": "3",
-       "lat": 24.602824,
-       "lon": 120.865592
       }
      ]
     },
@@ -58066,17 +58636,6 @@ const STATION_DATA = [
       },
       {
        "cel": "34",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "250",
-       "mt": "0",
-       "et": "3",
-       "lat": 24.602824,
-       "lon": 120.865592
-      },
-      {
-       "cel": "35",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -58321,7 +58880,7 @@ const STATION_DATA = [
  {
   "id": "415411",
   "siteName": "苗栗香榭",
-  "siteNameCV": "苗栗嘉盛L09苗栗福安",
+  "siteNameCV": "苗栗嘉盛L09苗栗香榭",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -58643,7 +59202,7 @@ const STATION_DATA = [
  {
   "id": "415412",
   "siteName": "銅鑼納姆內",
-  "siteNameCV": "苗栗銅鑼L21銅鑼永樂",
+  "siteNameCV": "苗栗銅鑼L21銅鑼納姆內",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -58886,8 +59445,8 @@ const STATION_DATA = [
  {
   "id": "415415",
   "siteName": "通霄隘口寮",
-  "siteNameCV": "苑裡漁香園mRRH",
-  "town": "通霄鎮",
+  "siteNameCV": "苗栗苑裡L09苑裡水波",
+  "town": "苑裡鎮",
   "towns": [
    "通霄鎮",
    "苑裡鎮",
@@ -59127,7 +59686,7 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010864",
        "az": "180",
-       "mt": "1",
+       "mt": "0",
        "et": "5",
        "lat": 24.438248,
        "lon": 120.681796
@@ -59396,7 +59955,7 @@ const STATION_DATA = [
  {
   "id": "415419",
   "siteName": "竹南京元三",
-  "siteNameCV": "竹南頭份L15竹南京元二廠",
+  "siteNameCV": "竹南頭份L15竹南京元",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -59806,7 +60365,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "250",
        "mt": "6",
-       "et": "16",
+       "et": "6",
        "lat": 24.55608,
        "lon": 120.84615
       },
@@ -59817,7 +60376,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "250",
        "mt": "6",
-       "et": "12",
+       "et": "3",
        "lat": 24.55608,
        "lon": 120.84615
       }
@@ -60454,7 +61013,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "0",
-       "et": "14",
+       "et": "10",
        "lat": 24.57591,
        "lon": 120.84023
       },
@@ -60465,7 +61024,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "0",
-       "et": "11",
+       "et": "6",
        "lat": 24.57591,
        "lon": 120.84023
       },
@@ -60476,7 +61035,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "0",
-       "et": "11",
+       "et": "6",
        "lat": 24.57591,
        "lon": 120.84023
       },
@@ -60487,7 +61046,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "0",
-       "et": "11",
+       "et": "6",
        "lat": 24.57591,
        "lon": 120.84023
       },
@@ -60498,7 +61057,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "0",
-       "et": "11",
+       "et": "6",
        "lat": 24.57591,
        "lon": 120.84023
       }
@@ -61980,7 +62539,7 @@ const STATION_DATA = [
  {
   "id": "415433",
   "siteName": "頭份土牛新",
-  "siteNameCV": "竹南頭份L19頭份為恭東興",
+  "siteNameCV": "竹南頭份L19頭份土牛新",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -62710,7 +63269,7 @@ const STATION_DATA = [
  {
   "id": "415443",
   "siteName": "獅潭玖順",
-  "siteNameCV": "苗栗獅潭L04獅潭玖順",
+  "siteNameCV": "苗栗獅潭L04獅潭鹽水坑",
   "town": "獅潭鄉",
   "towns": [
    "獅潭鄉",
@@ -62972,7 +63531,7 @@ const STATION_DATA = [
  {
   "id": "415444",
   "siteName": "銅鑼竹森",
-  "siteNameCV": "苗栗銅鑼L03銅鑼福興",
+  "siteNameCV": "苗栗銅鑼L03銅鑼竹森",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -63519,7 +64078,7 @@ const STATION_DATA = [
  {
   "id": "415446",
   "siteName": "造橋談文北",
-  "siteNameCV": "竹南竹南L06造橋潭內",
+  "siteNameCV": "竹南竹南L06造橋談文北RH2",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -63840,7 +64399,7 @@ const STATION_DATA = [
  {
   "id": "415448",
   "siteName": "苗栗上苗",
-  "siteNameCV": "苗栗嘉盛L03苗栗上苗",
+  "siteNameCV": "苗栗嘉盛L03苗栗忠貞",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -63999,7 +64558,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "30",
        "mt": "3",
-       "et": "9",
+       "et": "12",
        "lat": 24.57447,
        "lon": 120.84116
       },
@@ -64010,7 +64569,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "30",
        "mt": "3",
-       "et": "4",
+       "et": "9",
        "lat": 24.57447,
        "lon": 120.84116
       },
@@ -64021,7 +64580,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "30",
        "mt": "3",
-       "et": "4",
+       "et": "9",
        "lat": 24.57447,
        "lon": 120.84116
       }
@@ -64048,7 +64607,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "150",
        "mt": "2",
-       "et": "5",
+       "et": "7",
        "lat": 24.57447,
        "lon": 120.84116
       },
@@ -64059,7 +64618,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "150",
        "mt": "2",
-       "et": "5",
+       "et": "7",
        "lat": 24.57447,
        "lon": 120.84116
       }
@@ -64075,7 +64634,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "220",
        "mt": "2",
-       "et": "10",
+       "et": "12",
        "lat": 24.57447,
        "lon": 120.84116
       },
@@ -64086,7 +64645,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "220",
        "mt": "2",
-       "et": "7",
+       "et": "9",
        "lat": 24.57447,
        "lon": 120.84116
       },
@@ -64097,7 +64656,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "220",
        "mt": "2",
-       "et": "7",
+       "et": "9",
        "lat": 24.57447,
        "lon": 120.84116
       }
@@ -64828,7 +65387,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "0",
        "mt": "10",
-       "et": "8",
+       "et": "7",
        "lat": 24.42401,
        "lon": 120.83458
       },
@@ -64882,7 +65441,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "260",
        "mt": "1",
-       "et": "8",
+       "et": "6",
        "lat": 24.42401,
        "lon": 120.83458
       },
@@ -64906,7 +65465,6 @@ const STATION_DATA = [
   "smod": {
    "銅鑼九天玄武": [
     "Fire",
-    "Low DC Voltage",
     "Power Generator",
     "Door",
     "AC Power",
@@ -65370,7 +65928,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "0",
+       "et": "2.5",
        "lat": 24.430492,
        "lon": 120.86571
       },
@@ -65381,7 +65939,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "2.5",
+       "et": "0",
        "lat": 24.430492,
        "lon": 120.86571
       },
@@ -65392,7 +65950,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "70",
        "mt": "0",
-       "et": "2.5",
+       "et": "0",
        "lat": 24.430492,
        "lon": 120.86571
       },
@@ -65488,7 +66046,7 @@ const STATION_DATA = [
  {
   "id": "416302",
   "siteName": "竹南公義科專",
-  "siteNameCV": "竹南大埔L05竹南公義科專",
+  "siteNameCV": "竹南大埔L05竹南亨福",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -65684,7 +66242,7 @@ const STATION_DATA = [
  {
   "id": "416303",
   "siteName": "竹南營業BBU2",
-  "siteNameCV": "竹南竹南L01頭份尖豐RH1",
+  "siteNameCV": "竹南竹南L01竹南新南五谷",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -65903,7 +66461,7 @@ const STATION_DATA = [
  {
   "id": "416901",
   "siteName": "公館公館BBU1",
-  "siteNameCV": "獅潭東坑RH3",
+  "siteNameCV": "獅潭協雲宮RH1",
   "town": "獅潭鄉",
   "towns": [
    "獅潭鄉",
@@ -65997,7 +66555,7 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "80010761",
        "az": "220",
-       "mt": "2",
+       "mt": "-2",
        "et": "3",
        "lat": 24.473179,
        "lon": 120.869862
@@ -66263,7 +66821,7 @@ const STATION_DATA = [
  {
   "id": "416904",
   "siteName": "銅鑼銅鑼BBU5",
-  "siteNameCV": "銅鑼茶廠RH2",
+  "siteNameCV": "銅鑼樟樹RH1",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -66368,7 +66926,7 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "0",
-       "mt": "0",
+       "mt": "2",
        "et": "7",
        "lat": 24.46027,
        "lon": 120.77552
@@ -66397,8 +66955,8 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "40",
-       "mt": "0",
-       "et": "6",
+       "mt": "1",
+       "et": "7",
        "lat": 24.45388,
        "lon": 120.76557
       },
@@ -66408,8 +66966,8 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "DBXLH-6565A-VTM",
        "az": "40",
-       "mt": "0",
-       "et": "2",
+       "mt": "1",
+       "et": "3",
        "lat": 24.45388,
        "lon": 120.76557
       }
@@ -66458,7 +67016,7 @@ const STATION_DATA = [
  {
   "id": "416906",
   "siteName": "大湖大湖BBU5",
-  "siteNameCV": "大湖香林RH2",
+  "siteNameCV": "泰安苗62線RH1",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -66620,7 +67178,7 @@ const STATION_DATA = [
  {
   "id": "416909",
   "siteName": "通霄通灣一品",
-  "siteNameCV": "苗栗通霄L12通霄楓樹窩RH3",
+  "siteNameCV": "苗栗通霄L12通灣一品",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -66780,7 +67338,7 @@ const STATION_DATA = [
      "sec": 4,
      "cells": [
       {
-       "cel": "43",
+       "cel": "42",
        "cov": "Outdoor",
        "rmod": "AHEGG",
        "ant": "80010761",
@@ -66791,13 +67349,15 @@ const STATION_DATA = [
        "lon": 120.70114
       },
       {
-       "cel": "42",
+       "cel": "43",
        "cov": "Outdoor",
        "rmod": "AHEGG",
-       "ant": "",
-       "az": "",
+       "ant": "80010761",
+       "az": "80",
        "mt": "0",
-       "et": "3"
+       "et": "3",
+       "lat": 24.50548,
+       "lon": 120.70114
       }
      ]
     }
@@ -66818,6 +67378,17 @@ const STATION_DATA = [
        "lon": 120.74019
       },
       {
+       "cel": "52",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "80010761",
+       "az": "150",
+       "mt": "0",
+       "et": "3",
+       "lat": 24.48472,
+       "lon": 120.74019
+      },
+      {
        "cel": "53",
        "cov": "Outdoor",
        "rmod": "AHEGG",
@@ -66829,22 +67400,15 @@ const STATION_DATA = [
        "lon": 120.74019
       },
       {
-       "cel": "52",
-       "cov": "Outdoor",
-       "rmod": "AHEGG",
-       "ant": "",
-       "az": "",
-       "mt": "0",
-       "et": "3"
-      },
-      {
        "cel": "57",
        "cov": "Outdoor",
        "rmod": "FHDB",
-       "ant": "",
-       "az": "",
+       "ant": "80010761",
+       "az": "150",
        "mt": "0",
-       "et": "6"
+       "et": "6",
+       "lat": 24.48472,
+       "lon": 120.74019
       }
      ]
     }
@@ -66908,7 +67472,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "80",
        "mt": "4",
-       "et": "6",
+       "et": "3",
        "lat": 24.409516,
        "lon": 120.799298
       },
@@ -66936,7 +67500,7 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "742215",
        "az": "50",
-       "mt": "2",
+       "mt": "0",
        "et": "0",
        "lat": 24.377689,
        "lon": 120.782369
@@ -67463,7 +68027,7 @@ const STATION_DATA = [
  {
   "id": "416920",
   "siteName": "頭屋機房BBU1",
-  "siteNameCV": "頭屋湳坑RH2",
+  "siteNameCV": "頭屋明德路RH1",
   "town": "頭屋鄉",
   "towns": [
    "頭屋鄉",
@@ -67711,7 +68275,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "120",
        "mt": "0",
-       "et": "12",
+       "et": "10",
        "lat": 24.55683,
        "lon": 120.8163
       },
@@ -67722,7 +68286,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "120",
        "mt": "0",
-       "et": "8",
+       "et": "6",
        "lat": 24.55683,
        "lon": 120.8163
       },
@@ -67733,7 +68297,7 @@ const STATION_DATA = [
        "ant": "RRV4-65A-R6N43",
        "az": "120",
        "mt": "0",
-       "et": "8",
+       "et": "6",
        "lat": 24.55683,
        "lon": 120.8163
       },
@@ -68342,7 +68906,7 @@ const STATION_DATA = [
  {
   "id": "416930",
   "siteName": "造橋大西BBU3",
-  "siteNameCV": "竹南造橋L07造橋牛欄湖RH5",
+  "siteNameCV": "竹南造橋L07造橋北苑RH3",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -69128,7 +69692,7 @@ const STATION_DATA = [
  {
   "id": "416935",
   "siteName": "苗栗苗栗BBU6",
-  "siteNameCV": "苗栗中央L22晉陞太空",
+  "siteNameCV": "苗栗中央L22苗栗杜石地",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -69210,8 +69774,8 @@ const STATION_DATA = [
        "rmod": "AHEGG",
        "ant": "DBXLH-6565A-VTM",
        "az": "40",
-       "mt": "1",
-       "et": "5",
+       "mt": "0",
+       "et": "3",
        "lat": 24.561424,
        "lon": 120.788115
       }
@@ -69444,7 +70008,7 @@ const STATION_DATA = [
  {
   "id": "416936",
   "siteName": "頭份斗煥新訓",
-  "siteNameCV": "竹南頭份L28頭份斗煥新訓",
+  "siteNameCV": "竹南頭份L28頭份雙喜新",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -69860,7 +70424,7 @@ const STATION_DATA = [
        "ant": "RVVPX303.6F12R2",
        "az": "250",
        "mt": "0",
-       "et": "9",
+       "et": "10",
        "lat": 24.558887,
        "lon": 120.8263
       }
@@ -70329,7 +70893,7 @@ const STATION_DATA = [
  {
   "id": "417112",
   "siteName": "竹南康華",
-  "siteNameCV": "竹南大埔L07竹南康華",
+  "siteNameCV": "竹南大埔L07竹南冠軍",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -70437,7 +71001,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "180",
        "mt": "2",
-       "et": "5",
+       "et": "7",
        "lat": 24.71461,
        "lon": 120.87736
       },
@@ -70448,7 +71012,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "180",
        "mt": "2",
-       "et": "5",
+       "et": "7",
        "lat": 24.71461,
        "lon": 120.87736
       }
@@ -70534,19 +71098,12 @@ const STATION_DATA = [
        "cel": "44",
        "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
+       "ant": "DBXLH-6565A-VTM",
+       "az": "20",
        "mt": "0",
-       "et": "7"
-      },
-      {
-       "cel": "45",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "0",
-       "et": "7"
+       "et": "7",
+       "lat": 24.70641,
+       "lon": 120.88878
       }
      ]
     },
@@ -70628,19 +71185,12 @@ const STATION_DATA = [
        "cel": "64",
        "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
+       "ant": "DBXLH-6565A-VTM",
+       "az": "300",
        "mt": "0",
-       "et": "2"
-      },
-      {
-       "cel": "65",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "0",
-       "et": "2"
+       "et": "2",
+       "lat": 24.70641,
+       "lon": 120.88878
       }
      ]
     }
@@ -70761,7 +71311,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "330",
        "mt": "0",
-       "et": "8",
+       "et": "9",
        "lat": 24.68624,
        "lon": 120.92761
       },
@@ -70947,7 +71497,7 @@ const STATION_DATA = [
  {
   "id": "417122",
   "siteName": "苗栗玉維",
-  "siteNameCV": "苗栗中央L24苗栗雲水瑤",
+  "siteNameCV": "苗栗中央L24苗栗市廣",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -71290,7 +71840,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "250",
        "mt": "4",
-       "et": "4",
+       "et": "5",
        "lat": 24.7153,
        "lon": 120.90555
       }
@@ -71686,7 +72236,7 @@ const STATION_DATA = [
  {
   "id": "417133",
   "siteName": "泰安洗水",
-  "siteNameCV": "苗栗泰安L01泰安大興",
+  "siteNameCV": "苗栗泰安L01泰安洗水",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -72106,7 +72656,7 @@ const STATION_DATA = [
  {
   "id": "417135",
   "siteName": "頭份自強",
-  "siteNameCV": "竹南頭份L07頭份自強",
+  "siteNameCV": "竹南頭份L07頭份愛伊堡",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -72385,7 +72935,7 @@ const STATION_DATA = [
  {
   "id": "417136",
   "siteName": "竹南東崎頂",
-  "siteNameCV": "竹南大埔L23竹南和仁",
+  "siteNameCV": "竹南大埔L23竹南東崎頂",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -72604,7 +73154,7 @@ const STATION_DATA = [
  {
   "id": "417140",
   "siteName": "竹南福德",
-  "siteNameCV": "竹南復興L01竹南福德",
+  "siteNameCV": "竹南復興L01竹南獅山",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -73125,7 +73675,7 @@ const STATION_DATA = [
  {
   "id": "417143",
   "siteName": "造橋談文西",
-  "siteNameCV": "竹南豐湖L03造橋談文西",
+  "siteNameCV": "竹南豐湖L03造橋九車籠RH2",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -73375,7 +73925,7 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "RRV4-65A-R6N43",
        "az": "50",
-       "mt": "2",
+       "mt": "0",
        "et": "7",
        "lat": 24.6342,
        "lon": 120.83922
@@ -73433,7 +73983,7 @@ const STATION_DATA = [
  {
   "id": "417145",
   "siteName": "頭屋農會",
-  "siteNameCV": "苗栗頭屋L06頭屋尖豐",
+  "siteNameCV": "苗栗頭屋L06頭屋農會",
   "town": "頭屋鄉",
   "towns": [
    "頭屋鄉",
@@ -74865,7 +75415,7 @@ const STATION_DATA = [
  {
   "id": "417204",
   "siteName": "頭份頭份BBU2",
-  "siteNameCV": "竹南頭份L01頭份水管站RH2",
+  "siteNameCV": "竹南頭份L01頭份豁然RH3",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -75609,7 +76159,7 @@ const STATION_DATA = [
  {
   "id": "417209",
   "siteName": "卓蘭卓蘭BBU3",
-  "siteNameCV": "東勢卓蘭L07卓蘭內灣雄聖",
+  "siteNameCV": "東勢卓蘭L07卓蘭台電宿舍R2",
   "town": "卓蘭鎮",
   "towns": [
    "卓蘭鎮",
@@ -76105,7 +76655,7 @@ const STATION_DATA = [
  {
   "id": "417211",
   "siteName": "大湖巧克力雲莊",
-  "siteNameCV": "苗栗大湖L09大湖法雲寺RH",
+  "siteNameCV": "苗栗大湖L09大湖巧克力雲莊",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -76702,7 +77252,7 @@ const STATION_DATA = [
  {
   "id": "417224",
   "siteName": "頭份山下八德",
-  "siteNameCV": "竹南頭份L04頭份山下八德",
+  "siteNameCV": "竹南頭份L04頭份大勇",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -77483,7 +78033,7 @@ const STATION_DATA = [
  {
   "id": "417238",
   "siteName": "苑裡山腳BBU5",
-  "siteNameCV": "苑裡大埔RH1",
+  "siteNameCV": "苑裡福田RH3",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -78385,7 +78935,7 @@ const STATION_DATA = [
        "rmod": "FHEB",
        "ant": "RRV4-65A-R6N43",
        "az": "120",
-       "mt": "0",
+       "mt": "-6",
        "et": "2",
        "lat": 24.385769,
        "lon": 120.80796
@@ -78893,7 +79443,7 @@ const STATION_DATA = [
  {
   "id": "417601",
   "siteName": "銅鑼銅鑼BBU4",
-  "siteNameCV": "苗栗銅鑼L20銅科京元電一廠",
+  "siteNameCV": "苗栗銅鑼L20苗119RH3",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -79052,7 +79602,7 @@ const STATION_DATA = [
  {
   "id": "417603",
   "siteName": "苑裡山腳BBU4",
-  "siteNameCV": "苗栗山腳L04苑裡山柑",
+  "siteNameCV": "苗栗山腳L04泰田支30R3",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -79644,7 +80194,7 @@ const STATION_DATA = [
  {
   "id": "417608",
   "siteName": "竹南旺能",
-  "siteNameCV": "竹南大埔L02竹南隆達",
+  "siteNameCV": "竹南大埔L02竹南旺能",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -79970,7 +80520,7 @@ const STATION_DATA = [
  {
   "id": "417610",
   "siteName": "後龍海埔二",
-  "siteNameCV": "苗栗大山L03後龍海埔二",
+  "siteNameCV": "苗栗大山L03後龍海埔",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -80035,17 +80585,6 @@ const STATION_DATA = [
       },
       {
        "cel": "14",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "30",
-       "mt": "0",
-       "et": "4",
-       "lat": 24.64862,
-       "lon": 120.77236
-      },
-      {
-       "cel": "15",
        "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "80010864",
@@ -80138,18 +80677,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "220",
        "mt": "1",
-       "et": "8",
-       "lat": 24.64862,
-       "lon": 120.77236
-      },
-      {
-       "cel": "35",
-       "cov": "Outdoor",
-       "rmod": "FRHG",
-       "ant": "80010864",
-       "az": "220",
-       "mt": "1",
-       "et": "7",
+       "et": "4",
        "lat": 24.64862,
        "lon": 120.77236
       },
@@ -81087,7 +81615,7 @@ const STATION_DATA = [
  {
   "id": "417630",
   "siteName": "苗栗中央L31",
-  "siteNameCV": "苗栗中央L31苗栗中正門市MR",
+  "siteNameCV": "苗栗中央L31苗栗維新里S",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -81223,7 +81751,7 @@ const STATION_DATA = [
  {
   "id": "417636",
   "siteName": "銅鑼中平",
-  "siteNameCV": "苗栗公館L19銅鑼中平",
+  "siteNameCV": "苗栗公館L19銅鑼青欣牧場",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -81548,7 +82076,7 @@ const STATION_DATA = [
  {
   "id": "417638",
   "siteName": "通霄礦場新",
-  "siteNameCV": "苗栗通霄L11通霄礦場新",
+  "siteNameCV": "苗栗通霄L11下坪支RH",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -81773,7 +82301,7 @@ const STATION_DATA = [
  {
   "id": "417640",
   "siteName": "通霄烏眉",
-  "siteNameCV": "苗栗通霄L09通霄楓樹窩",
+  "siteNameCV": "苗栗通霄L09通霄烏眉",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -81972,7 +82500,8 @@ const STATION_DATA = [
    "苗栗通霄L09通霄烏眉": {
     "rmod": {
      "33": [
-      "AC Power"
+      "AC Power",
+      "SMR"
      ]
     }
    },
@@ -82358,7 +82887,7 @@ const STATION_DATA = [
  {
   "id": "417646",
   "siteName": "苑裡苑南",
-  "siteNameCV": "苗栗苑裡L12苑裡忠義",
+  "siteNameCV": "苗栗苑裡L12苑裡苑南",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -82758,139 +83287,6 @@ const STATION_DATA = [
   }
  },
  {
-  "id": "417648",
-  "siteName": "西湖下埔",
-  "siteNameCV": "西湖下埔",
-  "town": "西湖鄉",
-  "towns": [
-   "西湖鄉"
-  ],
-  "sec": "s1/2/3",
-  "secs": [
-   "s1/2/3"
-  ],
-  "stations": [
-   "西湖下埔"
-  ],
-  "coords": [
-   {
-    "lat": 24.52169,
-    "lon": 120.76675
-   }
-  ],
-  "cells": {
-   "西湖下埔": [
-    {
-     "sec": 1,
-     "cells": [
-      {
-       "cel": "11",
-       "cov": "Outdoor",
-       "rmod": "FHDB",
-       "ant": "742215",
-       "az": "10",
-       "mt": "0",
-       "et": "7",
-       "lat": 24.52169,
-       "lon": 120.76675
-      },
-      {
-       "cel": "13",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "742215",
-       "az": "10",
-       "mt": "0",
-       "et": "4",
-       "lat": 24.52169,
-       "lon": 120.76675
-      }
-     ]
-    },
-    {
-     "sec": 2,
-     "cells": [
-      {
-       "cel": "21",
-       "cov": "Outdoor",
-       "rmod": "FHDB",
-       "ant": "742215",
-       "az": "170",
-       "mt": "0",
-       "et": "7",
-       "lat": 24.52169,
-       "lon": 120.76675
-      },
-      {
-       "cel": "23",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "742215",
-       "az": "170",
-       "mt": "0",
-       "et": "4",
-       "lat": 24.52169,
-       "lon": 120.76675
-      }
-     ]
-    },
-    {
-     "sec": 3,
-     "cells": [
-      {
-       "cel": "31",
-       "cov": "Outdoor",
-       "rmod": "FHDB",
-       "ant": "742215",
-       "az": "270",
-       "mt": "0",
-       "et": "7",
-       "lat": 24.52169,
-       "lon": 120.76675
-      },
-      {
-       "cel": "32",
-       "cov": "Outdoor",
-       "rmod": "FHEL",
-       "ant": "742215",
-       "az": "170",
-       "mt": "0",
-       "et": "4",
-       "lat": 24.52169,
-       "lon": 120.76675
-      },
-      {
-       "cel": "33",
-       "cov": "Outdoor",
-       "rmod": "FHEL",
-       "ant": "742215",
-       "az": "270",
-       "mt": "0",
-       "et": "4",
-       "lat": 24.52169,
-       "lon": 120.76675
-      }
-     ]
-    }
-   ]
-  },
-  "nrBtsId": "",
-  "ranType": "D-RAN",
-  "smod": {
-   "西湖下埔": [
-    "Door",
-    "Fire",
-    "Temperature",
-    "AC Power",
-    "Low DC Voltage",
-    "SMR Alarm",
-    "Power Generator",
-    "Mains power break",
-    "Power module failure"
-   ]
-  }
- },
- {
   "id": "417653",
   "siteName": "三義三義BBU2",
   "siteNameCV": "三義慈濟RH2",
@@ -82948,7 +83344,7 @@ const STATION_DATA = [
        "ant": "DBXLH-6565A-VTM",
        "az": "80",
        "mt": "1",
-       "et": "9",
+       "et": "10",
        "lat": 24.40326,
        "lon": 120.74886
       },
@@ -83001,7 +83397,7 @@ const STATION_DATA = [
  {
   "id": "417657",
   "siteName": "公館開礦",
-  "siteNameCV": "苗栗公館L08公館福基",
+  "siteNameCV": "苗栗公館L08公館開礦",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -83355,7 +83751,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "50",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.577288,
        "lon": 120.848888
       },
@@ -83366,7 +83762,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "50",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.577288,
        "lon": 120.848888
       },
@@ -83388,7 +83784,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "50",
        "mt": "0",
-       "et": "4",
+       "et": "5",
        "lat": 24.577288,
        "lon": 120.848888
       }
@@ -83464,7 +83860,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "320",
        "mt": "1",
-       "et": "9",
+       "et": "11",
        "lat": 24.577288,
        "lon": 120.848888
       },
@@ -83475,7 +83871,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "320",
        "mt": "1",
-       "et": "7",
+       "et": "9",
        "lat": 24.577288,
        "lon": 120.848888
       }
@@ -83553,7 +83949,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "70",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.563365,
        "lon": 120.844147
       },
@@ -83564,7 +83960,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "70",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.563365,
        "lon": 120.844147
       },
@@ -83575,7 +83971,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "70",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.563365,
        "lon": 120.844147
       },
@@ -83586,7 +83982,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "70",
        "mt": "0",
-       "et": "5",
+       "et": "6",
        "lat": 24.563365,
        "lon": 120.844147
       }
@@ -83920,7 +84316,7 @@ const STATION_DATA = [
  {
   "id": "417667",
   "siteName": "南庄南江",
-  "siteNameCV": "竹南南庄L04南庄南江",
+  "siteNameCV": "竹南南庄L04栗田庄RH1",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -84995,7 +85391,7 @@ const STATION_DATA = [
  {
   "id": "417696",
   "siteName": "竹南交流道",
-  "siteNameCV": "竹南復興L07竹南交流道",
+  "siteNameCV": "竹南復興L07竹南大厝鹽館",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -85770,7 +86166,7 @@ const STATION_DATA = [
  {
   "id": "417707",
   "siteName": "竹南奇美車塔二",
-  "siteNameCV": "竹南大埔L13竹南奇美車塔內",
+  "siteNameCV": "竹南大埔L13竹南群創內",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -85975,7 +86371,7 @@ const STATION_DATA = [
  {
   "id": "417708",
   "siteName": "三義台隧南口",
-  "siteNameCV": "苗栗鯉魚L04三義台隧三泰",
+  "siteNameCV": "苗栗鯉魚L04三義台隧南口",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -87214,7 +87610,7 @@ const STATION_DATA = [
  {
   "id": "417723",
   "siteName": "頭份芝山莊",
-  "siteNameCV": "竹南竹南L15頭份廣興羅RH4",
+  "siteNameCV": "竹南竹南L15頭份妙德寺RH3",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -87381,7 +87777,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "330",
        "mt": "0",
-       "et": "10",
+       "et": "6",
        "lat": 24.65538,
        "lon": 120.88693
       },
@@ -87392,7 +87788,7 @@ const STATION_DATA = [
        "ant": "80010664",
        "az": "330",
        "mt": "0",
-       "et": "10",
+       "et": "6",
        "lat": 24.65538,
        "lon": 120.88693
       }
@@ -87898,7 +88294,7 @@ const STATION_DATA = [
  {
   "id": "417726",
   "siteName": "公館玉谷",
-  "siteNameCV": "苗栗公館L10公館玉谷",
+  "siteNameCV": "苗栗公館L10公館中義社區",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -88124,7 +88520,7 @@ const STATION_DATA = [
  {
   "id": "417728",
   "siteName": "三義台隧北口",
-  "siteNameCV": "苗栗三義L17三義台隧北口",
+  "siteNameCV": "苗栗三義L17三義不遠山莊RH",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -88337,15 +88733,15 @@ const STATION_DATA = [
     "rmod": {
      "13": [
       "Door",
-      "Fire"
+      "Temperature",
+      "AC Power"
      ]
     }
    },
    "三義台隧北口": {
     "rmod": {
      "13": [
-      "Temperature",
-      "AC Power"
+      "Fire"
      ]
     }
    },
@@ -88394,62 +88790,7 @@ const STATION_DATA = [
    }
   ],
   "cells": {
-   "苗栗通霄L07通霄內湖牧場": [
-    {
-     "sec": 2,
-     "cells": [
-      {
-       "cel": "21",
-       "cov": "Outdoor",
-       "rmod": "FHDB",
-       "ant": "DBXLH-6565A-VTM",
-       "az": "250",
-       "mt": "0",
-       "et": "11",
-       "lat": 24.50236,
-       "lon": 120.71823
-      },
-      {
-       "cel": "23",
-       "cov": "Outdoor",
-       "rmod": "FXEB",
-       "ant": "DBXLH-6565A-VTM",
-       "az": "250",
-       "mt": "3",
-       "et": "4",
-       "lat": 24.50236,
-       "lon": 120.71823
-      }
-     ]
-    },
-    {
-     "sec": 3,
-     "cells": [
-      {
-       "cel": "31",
-       "cov": "Outdoor",
-       "rmod": "FHDB",
-       "ant": "DBXLH-6565A-VTM",
-       "az": "340",
-       "mt": "0",
-       "et": "11",
-       "lat": 24.50236,
-       "lon": 120.71823
-      },
-      {
-       "cel": "33",
-       "cov": "Outdoor",
-       "rmod": "FXEB",
-       "ant": "DBXLH-6565A-VTM",
-       "az": "340",
-       "mt": "3",
-       "et": "4",
-       "lat": 24.50236,
-       "lon": 120.71823
-      }
-     ]
-    }
-   ],
+   "苗栗通霄L07通霄內湖牧場": [],
    "苗栗通霄L07通霄南窩": [
     {
      "sec": 4,
@@ -88537,26 +88878,15 @@ const STATION_DATA = [
   "nrBtsId": "4617731",
   "ranType": "C-RAN",
   "eac": {
-   "苗栗通霄L07通霄內湖牧場": {
-    "rmod": {
-     "21": [
-      "AC Power"
-     ]
-    }
-   },
    "苗栗通霄L07通霄南窩": {
     "rmod": {
      "41": [
-      "AC Power",
-      "SMR"
+      "AC Power"
      ]
     }
    }
   },
   "lid": {
-   "苗栗通霄L07通霄內湖牧場": [
-    "L7731"
-   ],
    "苗栗通霄L07通霄南窩": [
     "L4028"
    ]
@@ -88730,7 +89060,7 @@ const STATION_DATA = [
  {
   "id": "417734",
   "siteName": "銅鑼台隧南口",
-  "siteNameCV": "苗栗銅鑼L15銅鑼台隧南口",
+  "siteNameCV": "苗栗銅鑼L15朝陽村108S",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -88903,7 +89233,7 @@ const STATION_DATA = [
  {
   "id": "417735",
   "siteName": "苗栗文發",
-  "siteNameCV": "苗栗中央L12苗栗英明",
+  "siteNameCV": "苗栗中央L12苗栗文發",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -89133,7 +89463,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "40",
        "mt": "3",
-       "et": "7",
+       "et": "8",
        "lat": 24.57043,
        "lon": 120.82008
       },
@@ -89144,7 +89474,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "40",
        "mt": "3",
-       "et": "7",
+       "et": "8",
        "lat": 24.57043,
        "lon": 120.82008
       },
@@ -89330,7 +89660,7 @@ const STATION_DATA = [
  {
   "id": "417738",
   "siteName": "竹南海口尾",
-  "siteNameCV": "竹南復興L04竹南塭內",
+  "siteNameCV": "竹南復興L04竹南海口尾",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -89378,7 +89708,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "80",
        "mt": "0",
-       "et": "4",
+       "et": "2.5",
        "lat": 24.67416,
        "lon": 120.85691
       },
@@ -89389,7 +89719,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "80",
        "mt": "0",
-       "et": "4",
+       "et": "2.5",
        "lat": 24.67416,
        "lon": 120.85691
       },
@@ -89689,7 +90019,7 @@ const STATION_DATA = [
  {
   "id": "417739",
   "siteName": "通霄五南",
-  "siteNameCV": "苗栗通霄L08通霄五南",
+  "siteNameCV": "苗栗通霄L08通霄新生",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -90418,7 +90748,7 @@ const STATION_DATA = [
  {
   "id": "417743",
   "siteName": "獅潭獅潭BBU3",
-  "siteNameCV": "苗栗獅潭L16獅潭療養院RH",
+  "siteNameCV": "苗栗獅潭L16獅潭小東勢RH1",
   "town": "獅潭鄉",
   "towns": [
    "獅潭鄉",
@@ -90522,7 +90852,7 @@ const STATION_DATA = [
        "rmod": "AHEGG",
        "ant": "DBXLH-6565A-VTM",
        "az": "60",
-       "mt": "0",
+       "mt": "2",
        "et": "0",
        "lat": 24.519938,
        "lon": 120.93713
@@ -90656,7 +90986,7 @@ const STATION_DATA = [
  {
   "id": "417744",
   "siteName": "竹南公館二",
-  "siteNameCV": "竹南竹南L05頭份蘆竹碾米新",
+  "siteNameCV": "竹南竹南L05竹南公館二",
   "town": "頭份市",
   "towns": [
    "竹南鎮",
@@ -90935,7 +91265,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "210",
        "mt": "0",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.67672,
        "lon": 120.88639
       },
@@ -90946,7 +91276,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "210",
        "mt": "0",
-       "et": "3",
+       "et": "2.5",
        "lat": 24.67672,
        "lon": 120.88639
       }
@@ -91270,7 +91600,7 @@ const STATION_DATA = [
  {
   "id": "417755",
   "siteName": "造橋中潭",
-  "siteNameCV": "竹南豐湖L04造橋九車籠RH2",
+  "siteNameCV": "竹南豐湖L04造橋中潭",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -91909,7 +92239,7 @@ const STATION_DATA = [
  {
   "id": "417769",
   "siteName": "後龍水尾",
-  "siteNameCV": "苗栗後龍L10後龍溪洲",
+  "siteNameCV": "苗栗後龍L10後龍水尾",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -92879,7 +93209,7 @@ const STATION_DATA = [
  {
   "id": "417783",
   "siteName": "苗栗天祥",
-  "siteNameCV": "苗栗中央L21後龍高隧南新1",
+  "siteNameCV": "苗栗中央L21麻園坑25",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -93137,10 +93467,12 @@ const STATION_DATA = [
      "51": [
       "AC Power",
       "Temperture",
-      "Fire"
+      "Fire",
+      "SMR Alarm"
      ],
      "53": [
       "AC Power",
+      "SMR Alarm",
       "Fire",
       "Temperature"
      ]
@@ -93151,6 +93483,7 @@ const STATION_DATA = [
      "23": [
       "Fire",
       "Temperature",
+      "SMR Alarm",
       "AC Power"
      ]
     }
@@ -93508,7 +93841,7 @@ const STATION_DATA = [
  {
   "id": "417788",
   "siteName": "公館渡船頭",
-  "siteNameCV": "苗栗公館L20公館渡船頭",
+  "siteNameCV": "苗栗公館L20公館高公局",
   "town": "公館鄉",
   "towns": [
    "公館鄉",
@@ -93858,7 +94191,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "270",
        "mt": "5",
-       "et": "5",
+       "et": "6",
        "lat": 24.53044,
        "lon": 120.825
       },
@@ -93869,7 +94202,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "270",
        "mt": "5",
-       "et": "5",
+       "et": "6",
        "lat": 24.53044,
        "lon": 120.825
       },
@@ -93880,7 +94213,7 @@ const STATION_DATA = [
        "ant": "C2D0510X6",
        "az": "270",
        "mt": "5",
-       "et": "5",
+       "et": "6",
        "lat": 24.53044,
        "lon": 120.825
       },
@@ -94598,7 +94931,7 @@ const STATION_DATA = [
  {
   "id": "417813",
   "siteName": "苑裡營業BBU7",
-  "siteNameCV": "苑裡玉田RH1",
+  "siteNameCV": "苑裡田心RH3",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -94889,8 +95222,8 @@ const STATION_DATA = [
  {
   "id": "417815",
   "siteName": "公館公館BBU2",
-  "siteNameCV": "苗栗公館L21七十份RH2",
-  "town": "銅鑼鄉",
+  "siteNameCV": "苗栗公館L21錫隘隧道",
+  "town": "獅潭鄉",
   "towns": [
    "銅鑼鄉",
    "銅鑼鄉",
@@ -95234,7 +95567,7 @@ const STATION_DATA = [
  {
   "id": "417817",
   "siteName": "銅鑼銅鑼BBU6",
-  "siteNameCV": "銅鑼新興RH1",
+  "siteNameCV": "銅科警察隊RH3",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -95613,7 +95946,7 @@ const STATION_DATA = [
  {
   "id": "417820",
   "siteName": "頭屋機房BBU2",
-  "siteNameCV": "苗栗頭屋L08北坑社區RH5",
+  "siteNameCV": "苗栗頭屋L08北坑國一RH6",
   "town": "頭屋鄉",
   "towns": [
    "頭屋鄉",
@@ -95974,7 +96307,7 @@ const STATION_DATA = [
  {
   "id": "417821",
   "siteName": "南庄南庄BBU3",
-  "siteNameCV": "南庄松濤意境RH3",
+  "siteNameCV": "南庄蘇維拉莊園RH2",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -96214,7 +96547,7 @@ const STATION_DATA = [
  {
   "id": "417823",
   "siteName": "苗栗苗栗BBU8",
-  "siteNameCV": "苗栗中央L09苗栗長春二廠",
+  "siteNameCV": "苗栗中央L09苗栗中油探採",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -96510,7 +96843,7 @@ const STATION_DATA = [
  {
   "id": "417826",
   "siteName": "後龍大山BBU2",
-  "siteNameCV": "苗栗大山L04後龍大山交流道",
+  "siteNameCV": "苗栗大山L04後龍渡船頭RH1",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -97004,7 +97337,7 @@ const STATION_DATA = [
  {
   "id": "417829",
   "siteName": "竹南復興BBU1",
-  "siteNameCV": "竹南復興L12竹南照南國小RH",
+  "siteNameCV": "竹南復興L12竹南育才RH5",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -97464,8 +97797,8 @@ const STATION_DATA = [
  {
   "id": "417893",
   "siteName": "頭份頭份BBU6",
-  "siteNameCV": "頭份下興一RH1",
-  "town": "竹南鎮",
+  "siteNameCV": "竹南京元五RH2",
+  "town": "頭份市",
   "towns": [
    "頭份市",
    "竹南鎮"
@@ -97841,7 +98174,7 @@ const STATION_DATA = [
  {
   "id": "417923",
   "siteName": "三義三義BBU8",
-  "siteNameCV": "三義德興池RH2",
+  "siteNameCV": "三義崩山RH4",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -97881,7 +98214,7 @@ const STATION_DATA = [
        "rmod": "AHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "190",
-       "mt": "3",
+       "mt": "2",
        "et": "0",
        "lat": 24.38941,
        "lon": 120.79647
@@ -98140,7 +98473,7 @@ const STATION_DATA = [
  {
   "id": "417927",
   "siteName": "西湖西湖BBU5",
-  "siteNameCV": "後龍南北坑RH2",
+  "siteNameCV": "後龍南北坑RH1",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -98379,7 +98712,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "260",
        "mt": "0",
-       "et": "12",
+       "et": "10",
        "lat": 24.372461,
        "lon": 120.694028
       },
@@ -98390,7 +98723,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "260",
        "mt": "0",
-       "et": "6",
+       "et": "4",
        "lat": 24.372461,
        "lon": 120.694028
       },
@@ -98401,7 +98734,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "260",
        "mt": "0",
-       "et": "12",
+       "et": "10",
        "lat": 24.372461,
        "lon": 120.694028
       }
@@ -99539,7 +99872,8 @@ const STATION_DATA = [
    "苗栗苑裡L07苑裡客庄三發": {
     "rmod": {
      "23": [
-      "AC Power"
+      "AC Power",
+      "SMR"
      ],
      "13": [
       "AC Power"
@@ -99624,7 +99958,7 @@ const STATION_DATA = [
  {
   "id": "417977",
   "siteName": "苑裡營業BBU8",
-  "siteNameCV": "苑裡營業B8縣高R2",
+  "siteNameCV": "苑裡營業B8鬼門關夜市RH",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -99657,42 +99991,8 @@ const STATION_DATA = [
    }
   ],
   "cells": {
-   "苑裡營業B8苑港R1": [
-    {
-     "sec": 1,
-     "cells": [
-      {
-       "cel": "13",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "V360QS-C3-3XR",
-       "az": "0",
-       "mt": "0",
-       "et": "0",
-       "lat": 24.458195,
-       "lon": 120.6529
-      }
-     ]
-    }
-   ],
-   "苑裡營業B8縣高R2": [
-    {
-     "sec": 2,
-     "cells": [
-      {
-       "cel": "23",
-       "cov": "Outdoor",
-       "rmod": "FHEB",
-       "ant": "742233",
-       "az": "20",
-       "mt": "3",
-       "et": "2",
-       "lat": 24.43815,
-       "lon": 120.66366
-      }
-     ]
-    }
-   ],
+   "苑裡營業B8苑港R1": [],
+   "苑裡營業B8縣高R2": [],
    "苑裡營業B8鬼門關夜市RH": [
     {
      "sec": 3,
@@ -99797,8 +100097,8 @@ const STATION_DATA = [
  {
   "id": "418903",
   "siteName": "竹南竹南L13",
-  "siteNameCV": "竹南竹南L13頭份帆宣RH8",
-  "town": "頭份市",
+  "siteNameCV": "竹南竹南L13竹南營業BBU1",
+  "town": "竹南鎮",
   "towns": [
    "頭份市",
    "頭份市",
@@ -100228,7 +100528,7 @@ const STATION_DATA = [
  {
   "id": "418920",
   "siteName": "後龍大山里S",
-  "siteNameCV": "苗栗大山L15後龍海埔里RH4",
+  "siteNameCV": "苗栗大山L15後龍外埔里S",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -100463,7 +100763,7 @@ const STATION_DATA = [
  {
   "id": "418923",
   "siteName": "後龍福寧里S",
-  "siteNameCV": "苗栗後龍L13後龍南幹線RH",
+  "siteNameCV": "苗栗後龍L13後龍衛生局RH",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -100707,7 +101007,7 @@ const STATION_DATA = [
  {
   "id": "418928",
   "siteName": "竹南南庄L15",
-  "siteNameCV": "竹南南庄L15南庄獅山村S",
+  "siteNameCV": "竹南南庄L15南庄田美",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -100938,7 +101238,7 @@ const STATION_DATA = [
  {
   "id": "418932",
   "siteName": "苗栗頭屋L15",
-  "siteNameCV": "苗栗頭屋L15頭屋象山村S",
+  "siteNameCV": "苗栗頭屋L15頭屋四方石RH",
   "town": "頭屋鄉",
   "towns": [
    "頭屋鄉",
@@ -101090,7 +101390,7 @@ const STATION_DATA = [
  {
   "id": "418935",
   "siteName": "西湖金獅村S",
-  "siteNameCV": "西湖羊寮崎RH2",
+  "siteNameCV": "苗栗西湖L15西湖四湖學堂RH",
   "town": "西湖鄉",
   "towns": [
    "西湖鄉",
@@ -101718,7 +102018,7 @@ const STATION_DATA = [
   "id": "418940",
   "siteName": "竹南大西L15",
   "siteNameCV": "竹南大西L15三灣大坪村S",
-  "town": "造橋鄉",
+  "town": "三灣鄉",
   "towns": [
    "三灣鄉",
    "造橋鄉",
@@ -101980,7 +102280,7 @@ const STATION_DATA = [
  {
   "id": "418941",
   "siteName": "苗栗三義L15",
-  "siteNameCV": "苗栗三義L15勝興停車場RH",
+  "siteNameCV": "苗栗三義L15西湖村S",
   "town": "三義鄉",
   "towns": [
    "三義鄉",
@@ -102289,7 +102589,7 @@ const STATION_DATA = [
  {
   "id": "418947",
   "siteName": "東勢卓蘭L15",
-  "siteNameCV": "東勢卓蘭L15卓蘭上新里S",
+  "siteNameCV": "東勢卓蘭L15卓蘭中山南枝RH",
   "town": "卓蘭鎮",
   "towns": [
    "卓蘭鎮",
@@ -102586,7 +102886,7 @@ const STATION_DATA = [
   "id": "418949",
   "siteName": "大湖武榮村S",
   "siteNameCV": "苗栗大湖L15大湖菊園",
-  "town": "大湖鄉",
+  "town": "獅潭鄉",
   "towns": [
    "大湖鄉",
    "大湖鄉",
@@ -103680,7 +103980,7 @@ const STATION_DATA = [
  {
   "id": "419543",
   "siteName": "竹南大厝",
-  "siteNameCV": "竹南竹南L09竹南大厝",
+  "siteNameCV": "竹南竹南L09竹南公館大埔頂",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -103788,7 +104088,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "170",
        "mt": "0",
-       "et": "4",
+       "et": "6",
        "lat": 24.67674,
        "lon": 120.88036
       },
@@ -103799,7 +104099,7 @@ const STATION_DATA = [
        "ant": "RV4S4-65A-R6",
        "az": "170",
        "mt": "0",
-       "et": "3",
+       "et": "6",
        "lat": 24.67674,
        "lon": 120.88036
       },
@@ -104487,7 +104787,7 @@ const STATION_DATA = [
  {
   "id": "419548",
   "siteName": "苗栗台肥",
-  "siteNameCV": "苗栗嘉盛L07苗栗消防局",
+  "siteNameCV": "苗栗嘉盛L07苗栗台肥",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -104704,7 +105004,7 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHDB",
        "ant": "RVV-65A-R3",
-       "az": "0",
+       "az": "30",
        "mt": "2",
        "et": "8",
        "lat": 24.58195,
@@ -104715,9 +105015,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "0",
+       "az": "30",
        "mt": "2",
-       "et": "3",
+       "et": "5",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104726,9 +105026,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "0",
+       "az": "30",
        "mt": "2",
-       "et": "3",
+       "et": "5",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104737,9 +105037,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHHB",
        "ant": "RVV-65A-R3",
-       "az": "0",
+       "az": "30",
        "mt": "4",
-       "et": "3",
+       "et": "5",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104748,9 +105048,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHHB",
        "ant": "RVV-65A-R3",
-       "az": "0",
+       "az": "30",
        "mt": "4",
-       "et": "3",
+       "et": "5",
        "lat": 24.58195,
        "lon": 120.84264
       }
@@ -104764,9 +105064,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHDB",
        "ant": "RVV-65A-R3",
-       "az": "90",
+       "az": "130",
        "mt": "2",
-       "et": "6",
+       "et": "10",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104775,9 +105075,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "90",
+       "az": "130",
        "mt": "2",
-       "et": "4",
+       "et": "6",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104786,9 +105086,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "90",
+       "az": "130",
        "mt": "2",
-       "et": "4",
+       "et": "6",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104797,9 +105097,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHHB",
        "ant": "RVV-65A-R3",
-       "az": "90",
+       "az": "130",
        "mt": "4",
-       "et": "4",
+       "et": "6",
        "lat": 24.58195,
        "lon": 120.84264
       },
@@ -104808,9 +105108,9 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHHB",
        "ant": "RVV-65A-R3",
-       "az": "90",
+       "az": "130",
        "mt": "4",
-       "et": "4",
+       "et": "6",
        "lat": 24.58195,
        "lon": 120.84264
       }
@@ -104824,7 +105124,7 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHDB",
        "ant": "RVV-65A-R3",
-       "az": "280",
+       "az": "290",
        "mt": "3",
        "et": "11",
        "lat": 24.58195,
@@ -104835,7 +105135,7 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "280",
+       "az": "290",
        "mt": "3",
        "et": "7",
        "lat": 24.58195,
@@ -104846,7 +105146,7 @@ const STATION_DATA = [
        "cov": "Outdoor",
        "rmod": "AHEB",
        "ant": "RVV-65A-R3",
-       "az": "280",
+       "az": "290",
        "mt": "3",
        "et": "7",
        "lat": 24.58195,
@@ -105127,7 +105427,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "0",
        "mt": "0",
-       "et": "6",
+       "et": "8",
        "lat": 24.49377,
        "lon": 120.82369
       }
@@ -105516,7 +105816,7 @@ const STATION_DATA = [
  {
   "id": "419555",
   "siteName": "銅鑼新雞隆",
-  "siteNameCV": "苗栗三義L10銅鑼新雞隆",
+  "siteNameCV": "苗栗三義L10三義雙連新",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -105737,7 +106037,7 @@ const STATION_DATA = [
  {
   "id": "419557",
   "siteName": "大湖大寮",
-  "siteNameCV": "苗栗大湖L08大湖大寮",
+  "siteNameCV": "苗栗大湖L08大湖南湖坑RH",
   "town": "大湖鄉",
   "towns": [
    "大湖鄉",
@@ -106014,14 +106314,14 @@ const STATION_DATA = [
     "L9557"
    ],
    "苗栗大湖L08大湖大順醫院": [
-    "L4619557N411"
+    "L419557L71"
    ]
   }
  },
  {
   "id": "422614",
   "siteName": "竹南頭份L38",
-  "siteNameCV": "竹南頭份L38頭份建國",
+  "siteNameCV": "竹南頭份L38頭份大同",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -107125,6 +107425,192 @@ const STATION_DATA = [
   "ranType": "C-RAN"
  },
  {
+  "id": "423048",
+  "siteName": "苗栗苑裡L32",
+  "siteNameCV": "苗栗苑裡L32苑裡高中",
+  "town": "苑裡鎮",
+  "towns": [
+   "苑裡鎮"
+  ],
+  "sec": "s1/2/3",
+  "secs": [
+   "s1/2/3"
+  ],
+  "stations": [
+   "苗栗苑裡L32苑裡高中"
+  ],
+  "coords": [
+   {
+    "lat": 24.448239,
+    "lon": 120.656194
+   }
+  ],
+  "cells": {
+   "苗栗苑裡L32苑裡高中": [
+    {
+     "sec": 1,
+     "cells": [
+      {
+       "cel": "11",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "80010864",
+       "az": "50",
+       "mt": "0",
+       "et": "8",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "13",
+       "cov": "Outdoor",
+       "rmod": "FHEB",
+       "ant": "80010864",
+       "az": "50",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "14",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "50",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "15",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "50",
+       "mt": "0",
+       "et": "4",
+       "lat": 24.448239,
+       "lon": 120.656194
+      }
+     ]
+    },
+    {
+     "sec": 2,
+     "cells": [
+      {
+       "cel": "21",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "80010864",
+       "az": "160",
+       "mt": "0",
+       "et": "6",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "23",
+       "cov": "Outdoor",
+       "rmod": "FHEB",
+       "ant": "80010864",
+       "az": "160",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "24",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "160",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "25",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "160",
+       "mt": "0",
+       "et": "2.5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      }
+     ]
+    },
+    {
+     "sec": 3,
+     "cells": [
+      {
+       "cel": "31",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "80010864",
+       "az": "260",
+       "mt": "0",
+       "et": "10",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "32",
+       "cov": "Outdoor",
+       "rmod": "FHEL",
+       "ant": "80010864",
+       "az": "260",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "33",
+       "cov": "Outdoor",
+       "rmod": "FHEL",
+       "ant": "80010864",
+       "az": "260",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "34",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "260",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      },
+      {
+       "cel": "35",
+       "cov": "Outdoor",
+       "rmod": "FRHG",
+       "ant": "80010864",
+       "az": "260",
+       "mt": "0",
+       "et": "5",
+       "lat": 24.448239,
+       "lon": 120.656194
+      }
+     ]
+    }
+   ]
+  },
+  "nrBtsId": "4623048",
+  "ranType": "C-RAN"
+ },
+ {
   "id": "423471",
   "siteName": "苗栗銅鑼L11",
   "siteNameCV": "苗栗銅鑼L11銅鑼太醫",
@@ -107163,7 +107649,7 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "80010864",
        "az": "90",
-       "mt": "2",
+       "mt": "1",
        "et": "5",
        "lat": 24.475199,
        "lon": 120.792734
@@ -107174,7 +107660,7 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010864",
        "az": "90",
-       "mt": "2",
+       "mt": "1",
        "et": "3",
        "lat": 24.475199,
        "lon": 120.792734
@@ -107196,7 +107682,7 @@ const STATION_DATA = [
        "rmod": "FRHG",
        "ant": "80010864",
        "az": "90",
-       "mt": "2",
+       "mt": "1",
        "et": "3",
        "lat": 24.475199,
        "lon": 120.792734
@@ -107207,7 +107693,7 @@ const STATION_DATA = [
        "rmod": "FRHG",
        "ant": "80010864",
        "az": "90",
-       "mt": "1",
+       "mt": "2",
        "et": "3",
        "lat": 24.475199,
        "lon": 120.792734
@@ -107493,7 +107979,7 @@ const STATION_DATA = [
  {
   "id": "423709",
   "siteName": "竹南豐湖L01",
-  "siteNameCV": "竹南豐湖L01造橋龍昇",
+  "siteNameCV": "竹南豐湖L01造橋後龍收費",
   "town": "造橋鄉",
   "towns": [
    "造橋鄉",
@@ -108357,7 +108843,7 @@ const STATION_DATA = [
  {
   "id": "423722",
   "siteName": "竹南竹南L10",
-  "siteNameCV": "竹南竹南L10竹南兆品",
+  "siteNameCV": "竹南竹南L10竹南崁頂",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -108767,7 +109253,7 @@ const STATION_DATA = [
  {
   "id": "423730",
   "siteName": "苗栗中央L25",
-  "siteNameCV": "苗栗中央L25苗栗苗栗",
+  "siteNameCV": "苗栗中央L25設備測試台",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -109187,7 +109673,7 @@ const STATION_DATA = [
  {
   "id": "423750",
   "siteName": "竹南竹南L11",
-  "siteNameCV": "竹南竹南L11竹南營業中心",
+  "siteNameCV": "竹南竹南L11竹南松茂米粉",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -110327,7 +110813,7 @@ const STATION_DATA = [
  {
   "id": "423760",
   "siteName": "竹南頭份L11",
-  "siteNameCV": "竹南頭份L11頭份中山",
+  "siteNameCV": "竹南頭份L11頭份頭份",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -110789,7 +111275,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "0",
-       "et": "7",
+       "et": "8",
        "lat": 24.68414,
        "lon": 120.93689
       },
@@ -110851,7 +111337,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "10",
+       "et": "11",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -110862,7 +111348,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -110873,7 +111359,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -110884,7 +111370,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -110895,7 +111381,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "4",
+       "et": "5",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -110906,7 +111392,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "60",
        "mt": "2",
-       "et": "10",
+       "et": "11",
        "lat": 24.68725,
        "lon": 120.92969
       }
@@ -111004,7 +111490,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "1",
-       "et": "6",
+       "et": "7",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -111015,7 +111501,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "1",
-       "et": "6",
+       "et": "7",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -111037,7 +111523,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "240",
        "mt": "1",
-       "et": "6",
+       "et": "7",
        "lat": 24.68725,
        "lon": 120.92969
       },
@@ -111407,7 +111893,7 @@ const STATION_DATA = [
  {
   "id": "423776",
   "siteName": "竹南南庄L08",
-  "siteNameCV": "竹南南庄L08南庄賽夏RH",
+  "siteNameCV": "竹南南庄L08南庄向天湖",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -112952,7 +113438,7 @@ const STATION_DATA = [
   },
   "lid": {
    "苗栗銅鑼L17銅鑼銅鑼": [
-    "L3791"
+    "L423791L12"
    ],
    "苗栗銅鑼L17銅鑼後龍溪": [
     "L3784"
@@ -112962,7 +113448,7 @@ const STATION_DATA = [
  {
   "id": "423795",
   "siteName": "東勢卓蘭L04",
-  "siteNameCV": "東勢卓蘭L03卓蘭食水坑",
+  "siteNameCV": "東勢卓蘭L03卓蘭卓蘭",
   "town": "卓蘭鎮",
   "towns": [
    "卓蘭鎮",
@@ -113130,7 +113616,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "2.5",
+       "et": "4.5",
        "lat": 24.31357,
        "lon": 120.82471
       },
@@ -113141,7 +113627,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "2.5",
+       "et": "4.5",
        "lat": 24.31357,
        "lon": 120.82471
       },
@@ -113152,7 +113638,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "2.5",
+       "et": "4.5",
        "lat": 24.31357,
        "lon": 120.82471
       },
@@ -113163,7 +113649,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "340",
        "mt": "3",
-       "et": "2.5",
+       "et": "4.5",
        "lat": 24.31357,
        "lon": 120.82471
       }
@@ -113287,7 +113773,7 @@ const STATION_DATA = [
  {
   "id": "423796",
   "siteName": "苗栗泰安L04",
-  "siteNameCV": "苗栗泰安L04獅潭八卦",
+  "siteNameCV": "苗栗泰安N04",
   "town": "獅潭鄉",
   "towns": [
    "泰安鄉",
@@ -113869,7 +114355,7 @@ const STATION_DATA = [
   },
   "lid": {
    "苗栗獅潭L05獅潭獅潭": [
-    "L3798"
+    "L417743L33"
    ],
    "苗栗獅潭L05獅潭農會": [
     "L7732"
@@ -113879,7 +114365,7 @@ const STATION_DATA = [
  {
   "id": "423808",
   "siteName": "苗栗山腳L15",
-  "siteNameCV": "苗栗山腳L15苑裡社苓RH3",
+  "siteNameCV": "苗栗山腳L15苑裡錦山RH",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -114344,7 +114830,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "4",
        "lat": 24.56886,
        "lon": 120.71312
       },
@@ -114355,7 +114841,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "4",
        "lat": 24.56886,
        "lon": 120.71312
       },
@@ -114377,7 +114863,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "120",
        "mt": "0",
-       "et": "6",
+       "et": "4",
        "lat": 24.56886,
        "lon": 120.71312
       },
@@ -114473,18 +114959,18 @@ const STATION_DATA = [
  {
   "id": "423819",
   "siteName": "苗栗苑裡L13",
-  "siteNameCV": "苑裡四季紅RH3",
+  "siteNameCV": "苑裡苑坑RH2",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
    "苑裡鎮",
    "苑裡鎮"
   ],
-  "sec": "s1_s2_s3",
+  "sec": "s1_s2_s3/4/5",
   "secs": [
    "s1",
    "s2",
-   "s3"
+   "s3/4/5"
   ],
   "stations": [
    "苑裡興隆RH1",
@@ -114578,7 +115064,7 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "TBXLHA-6565A-VTM",
        "az": "120",
-       "mt": "3",
+       "mt": "0",
        "et": "3",
        "lat": 24.44517,
        "lon": 120.66877
@@ -114622,6 +115108,34 @@ const STATION_DATA = [
        "et": "5",
        "lat": 24.410181,
        "lon": 120.658034
+      }
+     ]
+    },
+    {
+     "sec": 4,
+     "cells": [
+      {
+       "cel": "43",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "3"
+      }
+     ]
+    },
+    {
+     "sec": 5,
+     "cells": [
+      {
+       "cel": "53",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "8"
       }
      ]
     }
@@ -114915,7 +115429,7 @@ const STATION_DATA = [
  {
   "id": "423839",
   "siteName": "竹南南庄L07",
-  "siteNameCV": "竹南南庄L07南庄鱸鰻窟RH1",
+  "siteNameCV": "竹南南庄L07南庄容園谷RH2",
   "town": "南庄鄉",
   "towns": [
    "南庄鄉",
@@ -115795,7 +116309,7 @@ const STATION_DATA = [
  {
   "id": "424000",
   "siteName": "苗栗中央L34",
-  "siteNameCV": "苗栗中央L34苗栗福麗",
+  "siteNameCV": "苗栗中央L34苗栗宏苗大樓",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -115903,7 +116417,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "160",
        "mt": "3",
-       "et": "8",
+       "et": "9",
        "lat": 24.564322,
        "lon": 120.816731
       },
@@ -115914,7 +116428,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "160",
        "mt": "3",
-       "et": "8",
+       "et": "9",
        "lat": 24.564322,
        "lon": 120.816731
       },
@@ -115925,7 +116439,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "160",
        "mt": "3",
-       "et": "8",
+       "et": "9",
        "lat": 24.564322,
        "lon": 120.816731
       },
@@ -116025,7 +116539,7 @@ const STATION_DATA = [
        "ant": "RVV-65A-R3",
        "az": "140",
        "mt": "5",
-       "et": "8",
+       "et": "7",
        "lat": 24.55982,
        "lon": 120.82146
       },
@@ -116158,6 +116672,17 @@ const STATION_DATA = [
        "lon": 120.791253
       },
       {
+       "cel": "12",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "50",
+       "mt": "5",
+       "et": "5",
+       "lat": 24.410658,
+       "lon": 120.791253
+      },
+      {
        "cel": "13",
        "cov": "Outdoor",
        "rmod": "AHEGG",
@@ -116169,22 +116694,15 @@ const STATION_DATA = [
        "lon": 120.791253
       },
       {
-       "cel": "12",
-       "cov": "",
-       "rmod": "AHEGG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
-      },
-      {
        "cel": "17",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "AHDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "50",
+       "mt": "5",
+       "et": "8",
+       "lat": 24.410658,
+       "lon": 120.791253
       }
      ]
     },
@@ -116195,6 +116713,17 @@ const STATION_DATA = [
        "cel": "21",
        "cov": "Outdoor",
        "rmod": "AHDB",
+       "ant": "RVV-65A-R3",
+       "az": "150",
+       "mt": "5",
+       "et": "2",
+       "lat": 24.410658,
+       "lon": 120.791253
+      },
+      {
+       "cel": "22",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
        "ant": "RVV-65A-R3",
        "az": "150",
        "mt": "5",
@@ -116214,22 +116743,15 @@ const STATION_DATA = [
        "lon": 120.791253
       },
       {
-       "cel": "22",
-       "cov": "",
-       "rmod": "AHEGG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
-      },
-      {
        "cel": "27",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "AHDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "150",
+       "mt": "5",
+       "et": "2",
+       "lat": 24.410658,
+       "lon": 120.791253
       }
      ]
     },
@@ -116244,6 +116766,17 @@ const STATION_DATA = [
        "az": "260",
        "mt": "5",
        "et": "8",
+       "lat": 24.410658,
+       "lon": 120.791253
+      },
+      {
+       "cel": "32",
+       "cov": "Outdoor",
+       "rmod": "AHEGG",
+       "ant": "RVV-65A-R3",
+       "az": "260",
+       "mt": "5",
+       "et": "5",
        "lat": 24.410658,
        "lon": 120.791253
       },
@@ -116270,31 +116803,26 @@ const STATION_DATA = [
        "lon": 120.791253
       },
       {
-       "cel": "32",
-       "cov": "",
-       "rmod": "AHEGG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
-      },
-      {
        "cel": "35",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "FRHG",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "260",
+       "mt": "5",
+       "et": "5",
+       "lat": 24.410658,
+       "lon": 120.791253
       },
       {
        "cel": "37",
-       "cov": "",
+       "cov": "Outdoor",
        "rmod": "AHDB",
-       "ant": "",
-       "az": "",
-       "mt": "",
-       "et": ""
+       "ant": "RVV-65A-R3",
+       "az": "260",
+       "mt": "5",
+       "et": "8",
+       "lat": 24.410658,
+       "lon": 120.791253
       }
      ]
     }
@@ -116308,10 +116836,12 @@ const STATION_DATA = [
      "13": [
       "Door",
       "Fire",
-      "Temperature"
+      "Temperature",
+      "AC Power"
      ],
      "31": [
-      "SMR Alarm"
+      "SMR Alarm",
+      "AC Alarm"
      ]
     }
    }
@@ -116821,7 +117351,7 @@ const STATION_DATA = [
        "ant": "80010622V01",
        "az": "40",
        "mt": "0",
-       "et": "2.5",
+       "et": "4",
        "lat": 24.60186,
        "lon": 120.81877
       },
@@ -116832,7 +117362,7 @@ const STATION_DATA = [
        "ant": "80010622V01",
        "az": "40",
        "mt": "0",
-       "et": "2.5",
+       "et": "4",
        "lat": 24.60186,
        "lon": 120.81877
       },
@@ -116843,7 +117373,7 @@ const STATION_DATA = [
        "ant": "80010622V01",
        "az": "40",
        "mt": "0",
-       "et": "2.5",
+       "et": "4",
        "lat": 24.60186,
        "lon": 120.81877
       },
@@ -116969,8 +117499,8 @@ const STATION_DATA = [
  {
   "id": "424017",
   "siteName": "苗栗苑裡L16",
-  "siteNameCV": "苗栗苑裡L16消防分隊RH",
-  "town": "通霄鎮",
+  "siteNameCV": "苗栗苑裡L16新復里108S",
+  "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
    "苑裡鎮",
@@ -117435,7 +117965,7 @@ const STATION_DATA = [
  {
   "id": "424019",
   "siteName": "苗栗銅鑼L13",
-  "siteNameCV": "苗栗銅鑼L13樟樹村108S",
+  "siteNameCV": "苗栗銅鑼L13竹圍鍾RH",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -117562,7 +118092,7 @@ const STATION_DATA = [
  {
   "id": "424029",
   "siteName": "通霄楓樹",
-  "siteNameCV": "苗栗通霄L23通霄圳頭",
+  "siteNameCV": "苗栗通霄L23通霄楓樹",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -118177,7 +118707,7 @@ const STATION_DATA = [
  {
   "id": "424043",
   "siteName": "竹南三灣L04",
-  "siteNameCV": "竹南三灣L04三灣北坑RH",
+  "siteNameCV": "竹南三灣L04三灣永和幹RH",
   "town": "三灣鄉",
   "towns": [
    "三灣鄉",
@@ -118604,7 +119134,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "3",
-       "et": "8",
+       "et": "10",
        "lat": 24.55798,
        "lon": 120.82029
       },
@@ -118615,7 +119145,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "3",
-       "et": "4",
+       "et": "6",
        "lat": 24.55798,
        "lon": 120.82029
       },
@@ -118626,7 +119156,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "3",
-       "et": "4",
+       "et": "6",
        "lat": 24.55798,
        "lon": 120.82029
       },
@@ -118637,7 +119167,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "140",
        "mt": "5",
-       "et": "4",
+       "et": "6",
        "lat": 24.55798,
        "lon": 120.82029
       },
@@ -118977,7 +119507,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "90",
        "mt": "5",
-       "et": "7",
+       "et": "9",
        "lat": 24.56537,
        "lon": 120.82397
       },
@@ -118988,7 +119518,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "90",
        "mt": "5",
-       "et": "7",
+       "et": "9",
        "lat": 24.56537,
        "lon": 120.82397
       }
@@ -119040,7 +119570,7 @@ const STATION_DATA = [
  {
   "id": "424077",
   "siteName": "苗栗通霄L22",
-  "siteNameCV": "苗栗通霄L22通霄福興",
+  "siteNameCV": "苗栗通霄L22通霄內湖3鄰RH",
   "town": "通霄鎮",
   "towns": [
    "通霄鎮",
@@ -120504,12 +121034,12 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "11",
-       "cov": "Outdoor",
+       "cov": "Indoor",
        "rmod": "FHDB",
        "ant": "SLI2-06360",
        "az": "40",
-       "mt": "2",
-       "et": "2",
+       "mt": "0",
+       "et": "0",
        "lat": 24.61955,
        "lon": 120.85747
       },
@@ -120526,12 +121056,12 @@ const STATION_DATA = [
       },
       {
        "cel": "13",
-       "cov": "Outdoor",
+       "cov": "Indoor",
        "rmod": "FHEL",
        "ant": "SLI2-06360",
        "az": "40",
-       "mt": "2",
-       "et": "2",
+       "mt": "0",
+       "et": "0",
        "lat": 24.61955,
        "lon": 120.85747
       },
@@ -120566,12 +121096,12 @@ const STATION_DATA = [
      "cells": [
       {
        "cel": "21",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "FHDB",
        "ant": "SLI2-06360",
        "az": "0",
        "mt": "0",
-       "et": "0",
+       "et": "7",
        "lat": 24.61955,
        "lon": 120.85747
       },
@@ -120610,12 +121140,12 @@ const STATION_DATA = [
       },
       {
        "cel": "25",
-       "cov": "Indoor",
+       "cov": "Outdoor",
        "rmod": "FRHG",
        "ant": "SLI2-06360",
        "az": "0",
        "mt": "0",
-       "et": "0",
+       "et": "4",
        "lat": 24.61955,
        "lon": 120.85747
       }
@@ -120833,7 +121363,7 @@ const STATION_DATA = [
  {
   "id": "425384",
   "siteName": "苗栗苑裡L17",
-  "siteNameCV": "苗栗苑裡L17苑裡高隧MU2",
+  "siteNameCV": "苗栗苑裡L17苑裡高隧MU5",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -121277,7 +121807,7 @@ const STATION_DATA = [
  {
   "id": "425405",
   "siteName": "苗栗泰安L06",
-  "siteNameCV": "苗栗泰安L06泰安觀止",
+  "siteNameCV": "苗栗泰安L06泰安橫龍",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -121879,7 +122409,7 @@ const STATION_DATA = [
  {
   "id": "425414",
   "siteName": "苗栗泰安L02",
-  "siteNameCV": "苗栗泰安L02泰安八卦分校",
+  "siteNameCV": "苗栗泰安L02泰安溫泉",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -122090,7 +122620,7 @@ const STATION_DATA = [
  {
   "id": "425421",
   "siteName": "苗栗聯合大學",
-  "siteNameCV": "苗栗中央L49苗栗聯大餐廳",
+  "siteNameCV": "苗栗中央L49苗栗聯合大學",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -122134,7 +122664,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "80",
        "mt": "5",
-       "et": "11",
+       "et": "12",
        "lat": 24.54617,
        "lon": 120.81285
       },
@@ -122598,7 +123128,7 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "",
        "az": "",
-       "mt": "2",
+       "mt": "0",
        "et": "7"
       },
       {
@@ -122621,8 +123151,8 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "",
        "az": "",
-       "mt": "1",
-       "et": "7"
+       "mt": "0",
+       "et": "6"
       },
       {
        "cel": "33",
@@ -122760,7 +123290,7 @@ const STATION_DATA = [
  {
   "id": "426905",
   "siteName": "苗栗泰安L07",
-  "siteNameCV": "苗栗泰安L07泰安冬瓜山RH",
+  "siteNameCV": "苗栗泰安L07泰安半天寮",
   "town": "泰安鄉",
   "towns": [
    "泰安鄉",
@@ -123112,10 +123642,7 @@ const STATION_DATA = [
    "苗栗泰安L07泰安八卦力": {
     "rmod": {
      "73": [
-      "SMR",
-      "AC Power",
-      "Fire",
-      "Temperature"
+      "AC Power"
      ]
     }
    }
@@ -123129,7 +123656,7 @@ const STATION_DATA = [
  {
   "id": "426916",
   "siteName": "苗栗後龍L15",
-  "siteNameCV": "苗栗後龍L15後龍東明里S",
+  "siteNameCV": "苗栗後龍L15後龍水尾RH2",
   "town": "後龍鎮",
   "towns": [
    "後龍鎮",
@@ -123328,8 +123855,8 @@ const STATION_DATA = [
  {
   "id": "426920",
   "siteName": "苗栗頭屋L16",
-  "siteNameCV": "苗栗頭屋L16頭屋枋寮坑",
-  "town": "後龍鎮",
+  "siteNameCV": "苗栗頭屋L16頭屋尖豐路RH2",
+  "town": "頭屋鄉",
   "towns": [
    "後龍鎮",
    "頭屋鄉",
@@ -123584,7 +124111,7 @@ const STATION_DATA = [
  {
   "id": "427101",
   "siteName": "竹南頭份L49",
-  "siteNameCV": "竹南頭份L49頭份銀河",
+  "siteNameCV": "竹南頭份L49頭份民權",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -124107,7 +124634,7 @@ const STATION_DATA = [
  {
   "id": "427111",
   "siteName": "竹南大埔L14",
-  "siteNameCV": "竹南大埔L14竹南國衛院",
+  "siteNameCV": "竹南大埔L14竹南奇美內",
   "town": "竹南鎮",
   "towns": [
    "竹南鎮",
@@ -124242,7 +124769,7 @@ const STATION_DATA = [
        "rmod": "AHDB",
        "ant": "I-ATP1-698/2700",
        "az": "140",
-       "mt": "5",
+       "mt": "3",
        "et": "2",
        "lat": 24.705857,
        "lon": 120.913104
@@ -124291,7 +124818,7 @@ const STATION_DATA = [
        "rmod": "AHEGG",
        "ant": "I-ATP1-698/2700",
        "az": "290",
-       "mt": "0",
+       "mt": "2",
        "et": "0",
        "lat": 24.705857,
        "lon": 120.913104
@@ -124649,7 +125176,7 @@ const STATION_DATA = [
  {
   "id": "427126",
   "siteName": "苗栗南勢聯大",
-  "siteNameCV": "苗栗中央L50苗栗聯大第二宿舍",
+  "siteNameCV": "苗栗中央L50苗栗聯大綜合大樓",
   "town": "苗栗市",
   "towns": [
    "苗栗市",
@@ -124934,7 +125461,7 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "80010864",
        "az": "160",
-       "mt": "5",
+       "mt": "0",
        "et": "10",
        "lat": 24.54456,
        "lon": 120.81361
@@ -124956,7 +125483,7 @@ const STATION_DATA = [
        "rmod": "FHEL",
        "ant": "80010864",
        "az": "160",
-       "mt": "0",
+       "mt": "5",
        "et": "5",
        "lat": 24.54456,
        "lon": 120.81361
@@ -124967,7 +125494,7 @@ const STATION_DATA = [
        "rmod": "AHHB",
        "ant": "80010864",
        "az": "160",
-       "mt": "0",
+       "mt": "5",
        "et": "5",
        "lat": 24.54456,
        "lon": 120.81361
@@ -124978,7 +125505,7 @@ const STATION_DATA = [
        "rmod": "AHHB",
        "ant": "80010864",
        "az": "160",
-       "mt": "0",
+       "mt": "5",
        "et": "5",
        "lat": 24.54456,
        "lon": 120.81361
@@ -125086,7 +125613,7 @@ const STATION_DATA = [
  {
   "id": "427144",
   "siteName": "竹南頭份L37",
-  "siteNameCV": "竹南頭份L37頭份民生",
+  "siteNameCV": "竹南頭份L37頭份民族",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -126634,7 +127161,7 @@ const STATION_DATA = [
        "ant": "80010622",
        "az": "60",
        "mt": "4",
-       "et": "9",
+       "et": "10",
        "lat": 24.68797,
        "lon": 120.90409
       },
@@ -126645,7 +127172,7 @@ const STATION_DATA = [
        "ant": "80010622",
        "az": "60",
        "mt": "4",
-       "et": "9",
+       "et": "10",
        "lat": 24.68797,
        "lon": 120.90409
       },
@@ -126656,7 +127183,7 @@ const STATION_DATA = [
        "ant": "80010622",
        "az": "60",
        "mt": "4",
-       "et": "9",
+       "et": "10",
        "lat": 24.68797,
        "lon": 120.90409
       },
@@ -126908,9 +127435,9 @@ const STATION_DATA = [
   "towns": [
    "後龍鎮"
   ],
-  "sec": "s1/2",
+  "sec": "s1/2/3",
   "secs": [
-   "s1/2"
+   "s1/2/3"
   ],
   "stations": [
    "苗栗後龍L19後龍高鐵站"
@@ -127042,6 +127569,38 @@ const STATION_DATA = [
        "lon": 120.82517
       }
      ]
+    },
+    {
+     "sec": 3,
+     "cells": [
+      {
+       "cel": "31",
+       "cov": "Outdoor",
+       "rmod": "FXDB",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "0"
+      },
+      {
+       "cel": "32",
+       "cov": "Outdoor",
+       "rmod": "FHEL",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "0"
+      },
+      {
+       "cel": "33",
+       "cov": "Outdoor",
+       "rmod": "FHEL",
+       "ant": "",
+       "az": "",
+       "mt": "0",
+       "et": "0"
+      }
+     ]
     }
    ]
   },
@@ -127051,7 +127610,10 @@ const STATION_DATA = [
    "苗栗後龍L19後龍高鐵站": {
     "rmod": {
      "13": [
-      "AC Power"
+      "AC Power",
+      "SMR Alarm",
+      "Fire",
+      "Temperature"
      ]
     }
    }
@@ -127478,7 +128040,7 @@ const STATION_DATA = [
   },
   "lid": {
    "苗栗山腳L18苑裡南勢": [
-    "L7674"
+    "L4019"
    ],
    "苗栗山腳L18苑裡泰田": [
     "L3729"
@@ -127612,7 +128174,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "4",
-       "et": "6",
+       "et": "5",
        "lat": 24.56157,
        "lon": 120.83687
       },
@@ -127623,7 +128185,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "4",
-       "et": "6",
+       "et": "5",
        "lat": 24.56157,
        "lon": 120.83687
       },
@@ -127634,7 +128196,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "320",
        "mt": "4",
-       "et": "6",
+       "et": "5",
        "lat": 24.56157,
        "lon": 120.83687
       },
@@ -127988,7 +128550,7 @@ const STATION_DATA = [
  {
   "id": "427689",
   "siteName": "苗栗獅潭L01",
-  "siteNameCV": "苗栗獅潭L01大東勢RH1",
+  "siteNameCV": "苗栗獅潭L01百壽村RH2",
   "town": "獅潭鄉",
   "towns": [
    "獅潭鄉",
@@ -128448,7 +129010,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "170",
        "mt": "0",
-       "et": "7",
+       "et": "8",
        "lat": 24.38839,
        "lon": 120.68087
       },
@@ -128459,7 +129021,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "170",
        "mt": "0",
-       "et": "4",
+       "et": "5",
        "lat": 24.38839,
        "lon": 120.68087
       },
@@ -128470,7 +129032,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "170",
        "mt": "0",
-       "et": "4",
+       "et": "5",
        "lat": 24.38839,
        "lon": 120.68087
       },
@@ -128481,7 +129043,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "170",
        "mt": "0",
-       "et": "4",
+       "et": "5",
        "lat": 24.38839,
        "lon": 120.68087
       },
@@ -128492,7 +129054,7 @@ const STATION_DATA = [
        "ant": "80010864",
        "az": "170",
        "mt": "0",
-       "et": "4",
+       "et": "5",
        "lat": 24.38839,
        "lon": 120.68087
       }
@@ -129334,7 +129896,7 @@ const STATION_DATA = [
  {
   "id": "427787",
   "siteName": "竹南頭份L33",
-  "siteNameCV": "竹南頭份L33頭份仁愛新",
+  "siteNameCV": "竹南頭份L33頭份仁愛二",
   "town": "頭份市",
   "towns": [
    "頭份市",
@@ -129744,7 +130306,7 @@ const STATION_DATA = [
  {
   "id": "427796",
   "siteName": "苗栗銅鑼L18",
-  "siteNameCV": "苗栗銅鑼L18銅科公六",
+  "siteNameCV": "苗栗銅鑼L18銅鑼客委會園區",
   "town": "銅鑼鄉",
   "towns": [
    "銅鑼鄉",
@@ -129979,7 +130541,7 @@ const STATION_DATA = [
  {
   "id": "427810",
   "siteName": "苗栗山腳L16",
-  "siteNameCV": "苗栗山腳L16苑裡藍田RH",
+  "siteNameCV": "苗栗山腳L16南勢里RH2",
   "town": "苑裡鎮",
   "towns": [
    "苑裡鎮",
@@ -130585,8 +131147,8 @@ const STATION_DATA = [
        "rmod": "FHDB",
        "ant": "DBXLH-6565A-VTM",
        "az": "0",
-       "mt": "0",
-       "et": "6",
+       "mt": "4",
+       "et": "9",
        "lat": 24.6948,
        "lon": 120.9492
       },
@@ -130740,6 +131302,122 @@ const STATION_DATA = [
     "L7664"
    ]
   }
+ },
+ {
+  "id": "427969",
+  "siteName": "苗栗苗栗BBU9",
+  "siteNameCV": "苗栗中央L44苗栗府前三RH",
+  "town": "苗栗市",
+  "towns": [
+   "苗栗市",
+   "苗栗市",
+   "苗栗市"
+  ],
+  "sec": "s1_s2_s4",
+  "secs": [
+   "s1",
+   "s2",
+   "s4"
+  ],
+  "stations": [
+   "苗栗中央L44苗栗府前一RH1",
+   "苗栗中央L44苗栗府前二RH1",
+   "苗栗中央L44苗栗府前三RH"
+  ],
+  "coords": [
+   {
+    "lat": 24.564704,
+    "lon": 120.820785
+   },
+   {
+    "lat": 24.56353,
+    "lon": 120.82109
+   },
+   {
+    "lat": 24.56316,
+    "lon": 120.82064
+   }
+  ],
+  "cells": {
+   "苗栗中央L44苗栗府前一RH1": [
+    {
+     "sec": 1,
+     "cells": [
+      {
+       "cel": "11",
+       "cov": "Indoor",
+       "rmod": "FHDB",
+       "ant": "CELLMAX-O-25",
+       "az": "0",
+       "mt": "0",
+       "et": "0",
+       "lat": 24.564704,
+       "lon": 120.820785
+      },
+      {
+       "cel": "13",
+       "cov": "Indoor",
+       "rmod": "FHEB",
+       "ant": "CELLMAX-O-25",
+       "az": "0",
+       "mt": "0",
+       "et": "0",
+       "lat": 24.564704,
+       "lon": 120.820785
+      }
+     ]
+    }
+   ],
+   "苗栗中央L44苗栗府前二RH1": [
+    {
+     "sec": 2,
+     "cells": [
+      {
+       "cel": "23",
+       "cov": "Indoor",
+       "rmod": "FHEB",
+       "ant": "CELLMAX-O-25",
+       "az": "0",
+       "mt": "0",
+       "et": "0",
+       "lat": 24.56353,
+       "lon": 120.82109
+      }
+     ]
+    }
+   ],
+   "苗栗中央L44苗栗府前三RH": [
+    {
+     "sec": 4,
+     "cells": [
+      {
+       "cel": "41",
+       "cov": "Outdoor",
+       "rmod": "FHDB",
+       "ant": "CELLMAX-O-25",
+       "az": "0",
+       "mt": "0",
+       "et": "0",
+       "lat": 24.56316,
+       "lon": 120.82064
+      },
+      {
+       "cel": "43",
+       "cov": "Outdoor",
+       "rmod": "FHEB",
+       "ant": "CELLMAX-O-25",
+       "az": "0",
+       "mt": "0",
+       "et": "0",
+       "lat": 24.56316,
+       "lon": 120.82064
+      }
+     ]
+    }
+   ]
+  },
+  "nrBtsId": "4627969",
+  "ranType": "C-RAN"
  },
  {
   "id": "429541",
